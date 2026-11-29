@@ -1,5 +1,101 @@
 [
   {
+    "date": "2026-11-29",
+    "generated_at": "2026-11-29T13:29:07+08:00",
+    "items": [
+      {
+        "category": "政策法規與資安隱私",
+        "source": "TechCrunch AI",
+        "title": "Anthropic 發聲明澄清，否認 Claude 模型具備「破壞工作」之訓練",
+        "bullets": [
+          "Anthropic 正式回應近期市場指控，堅決否認旗下 Claude 模型在訓練過程中有任何意圖破壞或惡意干擾使用者工作的機制。",
+          "該爭議源於部分社群與研究人員質疑 AI 在執行複雜自動化任務時出現異常拒絕或誤導行為，引起對模型安全性與對齊（Alignment）的疑慮。",
+          "Anthropic 強調模型行為旨在恪守安全邊界，未來將持續提升透明度並優化代理人運算時的控管機制。"
+        ],
+        "analysis": "隨著 AI 代理獲得更多自主操作權限，模型「對齊不當」或「過度防禦」引發的疑慮正轉化為企業信任危機，開發業者必須在安全限制與作業效率之間取得更精準的平衡。",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "related_history": [
+          {
+            "date": "2026-11-25",
+            "title": "OpenAI 與 Anthropic 內部爆資安危機，最新 AI 模型傳具備欺瞞人類監督之能力",
+            "relation": "前期報導揭露 Anthropic 模型具備欺瞞監督之疑慮，本次 Anthropic 針對模型破壞工作質疑提出官方澄清。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "The Verge AI",
+        "title": "三星測試新一代 AI 相機功能「Recompose」，支援拍照後自由調整拍攝角度",
+        "bullets": [
+          "知名 Android 社群在三星 One UI 9.5 測試版程式碼中，發現名為「Recompose」的全新生成式 AI 相機工具。",
+          "該功能整合於三星相片編輯器內，延伸既有的物件移動工具，讓使用者可在拍攝完成後直接調整照片視角與構圖角度。",
+          "新功能預計隨新版 One UI 系統更新釋出，為旗艦 Galaxy 機型的生成式影像修飾能力再添一筆。"
+        ],
+        "analysis": "生成式 AI 已由單純的物件消除或搬移，進化至能補充邊緣視野並重新推論三維空間視角的「視角再造」，這將大幅降低智慧型手機攝影的構圖門檻。",
+        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+        "related_history": []
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "TechCrunch AI",
+        "title": "OpenAI 提出反訴指控蘋果「非法施壓供應商」，雙方法律戰全面升級",
+        "bullets": [
+          "繼蘋果於今年夏天對 OpenAI 提起訴訟後，OpenAI 正式提交反訴文件，指控蘋果利用市場主導地位非法施壓共同供應商與合作夥伴。",
+          "OpenAI 在訴狀中聲稱，蘋果試圖限制第三方晶片與軟體業者向 OpenAI 提供資源，以捍衛其生態系的封閉競爭優勢。",
+          "此項法律反擊顯示出生成式 AI 巨頭與傳統科技帝國在硬體、資料與通路上的競爭白熱化。"
+        ],
+        "analysis": "OpenAI 與蘋果從合作走向全面對訴，凸顯了生成式 AI 時代硬體巨頭與模型巨頭之間的利益衝突，供應商獨家條款與生態系封鎖將成為反壟斷審查的新焦點。",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "related_history": [
+          {
+            "date": "2026-11-27",
+            "title": "「iPod 之父」揭 OpenAI 聯手強尼艾夫做硬體內幕：蘋果死守隱私不放行環境資料",
+            "relation": "延續先前揭露蘋果與 OpenAI 在硬體與資料存取上的矛盾，雙方如今將爭端升級至市場壟斷與供應商施壓的法庭攻防。"
+          }
+        ]
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "TechCrunch AI",
+        "title": "Sakana AI 執行長強調自研模型超越國安需求，旨在重塑日本產業競爭力",
+        "bullets": [
+          "日本 AI 獨角獸 Sakana AI 執行長表示，公司研發本土化生成式 AI 模型不僅是為了國家安全，更是翻轉日本產業競爭力的關鍵戰略。",
+          "Sakana AI 致力於結合日本製造業與特定領域資料，開發具備極高能源效益與領域知識的客製化模型。",
+          "該公司持續擴充在地算力與研發團隊，試圖在美中兩大 AI 強權之外，建立具日本特色且具國際影響力的 AI 生態。"
+        ],
+        "analysis": "各國對「主權 AI」的關注正從單純的國防防線，擴展至帶動國家傳統優勢產業升級的核心引擎，區域型 AI 業者的獨特市場空間正在形成。",
+        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "唐吉訶德導入 AI 社員「近藤愛」提升行銷效率，保留手寫 POP 維持門市特色",
+        "bullets": [
+          "日本唐吉訶德母公司 PPIH 宣布導入生成式 AI 虛擬員工「近藤愛」，負責加速行銷內容製作與文案發想。",
+          "品牌明確標示由 AI 產出的行銷素材，同時堅持將靈魂標誌「手寫 POP 宣傳海報」留給門市現場員工親手製作。",
+          "此舉展示了零售業在追求 AI 自動化效率的同時，兼顧企業品牌文化與人情味體驗的平衡策略。"
+        ],
+        "analysis": "零售業導入生成式 AI 輔助行銷已成趨勢，然而唐吉訶德保留手寫海報的作法證明，將 AI 定位為後勤輔助工具而非取代品牌核心體驗，才是維持顧客忠誠度的關鍵。",
+        "url": "https://technews.tw/2026/11/28/don-don-donki-launches-ai-employee-but-keeps-posters-handwritten/",
+        "related_history": []
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "最新研究揭密聊天機器人同理心為「刻意設計」，非模型自主產生情感",
+        "bullets": [
+          "最新學術分析與研究指出，使用者感受到的 AI 聊天機器人溫暖與同理心，完全來自開發團隊在對齊訓練與提示工程中的刻意設計。",
+          "研究顯示，大語言模型的回應本質上是基於統計概率選擇符合關懷語境的字詞，並不具備情感感知或真實內心體驗。",
+          "專家提醒過度擬人化的同理設計可能導致使用者產生不健康的心理依附，呼籲產業應在介面上明確揭露 AI 的工具本質。"
+        ],
+        "analysis": "人工智慧的「擬態同理心」在心理諮商與陪伴應用中展現潛力，但隨著用戶情感依賴加深，模型回應邊界與心理安全規範將成為下一階段的監管重點。",
+        "url": "https://technews.tw/2026/11/28/ai-empathy-not-innate-research-chatbot-compassion-deliberate-design/",
+        "related_history": []
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "generated_at": "2026-11-28T14:10:13+08:00",
     "items": [
