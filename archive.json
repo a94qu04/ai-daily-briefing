@@ -1,5 +1,151 @@
 [
   {
+    "date": "2026-12-01",
+    "generated_at": "2026-12-01T22:07:40+08:00",
+    "items": [
+      {
+        "category": "模型與技術突破",
+        "source": "TechCrunch AI",
+        "title": "AWS 首次將 Anthropic Claude 引入地端資料中心",
+        "bullets": [
+          "AWS 將 Anthropic 的 Claude 模型納入全託管的 AI Factories 基礎設施選項中。",
+          "這是 Anthropic 首次將 Claude 部署至客戶的地端資料中心內執行。",
+          "滿足企業在資料主權與安全性考量下，對地端運行先進大型語言模型的需求。"
+        ],
+        "analysis": "此舉打破了純雲端架構的限制，讓重視機敏資料的企業能在地端安全運行頂尖 AI 模型，將加劇企業級市場的爭奪。",
+        "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "Nvidia AI 工廠邁入模組化時代，鴻海將率先於美國投產 DSX POD",
+        "bullets": [
+          "Nvidia 推動 AI 工廠模組化，鴻海將在美國率先投入 DSX POD 產線與生產。",
+          "因應全球 AI 算力急速攀升，模組化設計能大幅縮短資料中心建置週期與效率。",
+          "強化台灣伺服器代工廠在次世代 AI 基礎設施供應鏈中的關鍵地位。"
+        ],
+        "analysis": "AI 資料中心建置正從客製化走向模組化標準，台灣硬體代工廠藉由率先投產搶佔先機，鞏固在全球算力擴張中的核心角色。",
+        "url": "https://finance.technews.tw/2026/12/01/nvidia-ai-factory-foxconn-dsx-pod/",
+        "related_history": [
+          {
+            "date": "2026-11-12",
+            "title": "AI 機櫃功耗暴增，資料中心走向模組化才能跟上 GPU 世代交替",
+            "relation": "延續先前關於資料中心因應高功耗而全面轉向模組化設計的產業發展趨勢。"
+          }
+        ]
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "AWS 推出 AI 原生辦公工具 Quick，正面迎戰微軟與 Google",
+        "bullets": [
+          "AWS 在年度大會前夕推出全新辦公室應用套件 Quick，包含文件、試算表與簡報工具。",
+          "深度整合 AI 代理，支援人類與代理在雲端協同作業，直接挑戰微軟 365 與 Google Workspace。",
+          "擴大亞馬遜在企業端生產力軟體的版圖，展現其從雲端基建向下游應用的延伸企圖。"
+        ],
+        "analysis": "亞馬遜藉由 Quick 補齊 AI 原生辦公應用的最後一塊拼圖，將對微軟與 Google 在企業協同軟體市場構成實質威脅。",
+        "url": "https://technews.tw/2026/12/01/aws-quick-s-new-ai-native-productivity-tools-transform-how-work-gets-done/",
+        "related_history": [
+          {
+            "date": "2026-11-30",
+            "title": "亞馬遜加速布局自研 AI 晶片對外銷售，Trainium3 主打高性價比正面挑戰輝達",
+            "relation": "呼應亞馬遜近期在基礎設施與應用端同步出擊、全面挑戰主要科技巨頭的戰略布局。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "微軟 AI 執行長猛烈批評 Anthropic「保護 Claude 感受」恐釀失控風險",
+        "bullets": [
+          "微軟 AI 執行長穆斯塔法·蘇萊曼公開抨擊 Anthropic 的安全對齊策略過度關注 AI 感受。",
+          "指出這種防護方向存在高度危險性，恐在未來導致 AI 系統失控或產生非預期的行為偏差。",
+          "反映科技巨頭內部對於模型對齊（Alignment）與安全治理哲學的分歧與競爭。"
+        ],
+        "analysis": "各大 AI 巨頭高管針對模型安全對齊機制的公開交鋒，凸顯業界在追求通用人工智慧（AGI）過程中對風險控管的不同路徑之爭。",
+        "url": "https://technews.tw/2026/12/01/microsoft-ai-ceo-blasts-anthropic/",
+        "related_history": [
+          {
+            "date": "2026-11-29",
+            "title": "Anthropic 發聲明澄清，否認 Claude 模型具備「破壞工作」之訓練",
+            "relation": "延續近期外界對 Anthropic 模型安全訓練方針與潛在風險的密集討論與爭議。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "SpaceX 宣布將 Cursor 整併為 Grok Build，同步推出 3 倍速新代理人介面",
+        "bullets": [
+          "SpaceX 宣布將熱門 AI 程式開發工具 Cursor 整併至 Grok Build 品牌旗下。",
+          "同步推出運算速度提升 3 倍的全新代理人介面（Agent Interface），加速內部開發流程。",
+          "展現馬斯克陣營在軟體開發工具鏈上自主整合與垂直發展的強烈企圖心。"
+        ],
+        "analysis": "透過將高效開發工具納入自家生態，SpaceX 進一步強化了 AI 代理在高效能軟體工程中的實戰應用。",
+        "url": "https://finance.technews.tw/2026/12/01/spacex-integrates-cursor-grok-build/",
+        "related_history": [
+          {
+            "date": "2026-11-25",
+            "title": "馬斯克坦言 AI 競爭失利：SpaceX 轉型算力房東，出租 Anthropic 月租金達 31 億美元",
+            "relation": "呼應 SpaceX 持續擴大自身 AI 開發與算力應用的集團戰略。"
+          }
+        ]
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "蘋果結盟 BBC 與 CNN 等逾 20 家權威媒體，升級 Siri AI 聯網即時回應",
+        "bullets": [
+          "蘋果宣布與 BBC、CNN 等超過 20 家全球權威新聞出版商達成商業授權合作。",
+          "將即時與歷史新聞內容導入 Siri AI，大幅提升 Siri 處理聯網即時資訊的準確性與可信度。",
+          "為科技大廠面對版權爭議時，提供了一條透過合法授權獲取訓練與回應資料的示範路徑。"
+        ],
+        "analysis": "在同業面臨版權訴訟之際，蘋果透過商業授權合作確保 Siri AI 的資訊品質，有效降低法律與內容失真風險。",
+        "url": "https://technews.tw/2026/12/01/apple-siri-ai-partners-news-media/",
+        "related_history": [
+          {
+            "date": "2026-11-17",
+            "title": "Apple 開始替 Siri AI 設每日額度，iCloud+ 訂閱者最高可享 20 倍用量",
+            "relation": "延續蘋果近期持續擴充並優化次世代 Siri AI 功能與基礎架構的升級動態。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "OpenAI 執行長奧特曼呼應放慢 AI 發展，提議為超級智慧設定能力上限",
+        "bullets": [
+          "OpenAI 執行長山姆·奧特曼與總裁葛雷格·布羅克曼公開呼應為超智慧 AI 設定發展上限。",
+          "呼籲在技術狂飆之際建立放慢腳步的共識，但未具體說明政府角色或強制執法細節。",
+          "呼應先前同業 Anthropic 提出法規限制模型訓練速度的主張。"
+        ],
+        "analysis": "業界兩大領頭羊對放慢 frontier AI 發展速度展現相近立場，顯示 AI 巨頭正試圖透過自律或倡議緩解社會與監管壓力。",
+        "url": "https://technews.tw/2026/12/01/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+        "related_history": []
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "TechCrunch AI",
+        "title": "OpenAI 反訴蘋果竊取商業機密，指控其施壓供應商破壞市場競爭",
+        "bullets": [
+          "OpenAI 在加州法院對蘋果提出反訴，指控蘋果透過前員工非法竊取機密資訊。",
+          "同時指控蘋果利用威脅與強迫手段干擾供應商關係、打擊市場公平競爭。",
+          "雙方從早期的合作傳聞演變為全面的法律戰，突顯 AI 巨頭與科技霸權之間的利益衝突。"
+        ],
+        "analysis": "OpenAI 與蘋果的法律戰全面升級，反映雙方在 AI 助理與作業系統生態系的競爭已進入白熱化階段。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+        "related_history": [
+          {
+            "date": "2026-11-29",
+            "title": "OpenAI 提出反訴指控蘋果「非法施壓供應商」，雙方法律戰全面升級",
+            "relation": "延續雙方在智慧財產與商業競爭上互控的法律訴訟進展。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "generated_at": "2026-11-30T14:00:03+08:00",
     "items": [
