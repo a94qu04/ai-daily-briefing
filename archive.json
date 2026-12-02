@@ -1,5 +1,143 @@
 [
   {
+    "date": "2026-12-03",
+    "generated_at": "2026-12-03T03:57:45+08:00",
+    "items": [
+      {
+        "category": "模型與技術突破",
+        "source": "The Verge AI",
+        "title": "Google 發表 Gemini 4 Live 語音模型：反應速度提升三倍，支援主動式即時影像分析",
+        "bullets": [
+          "Google 推出新一代 Gemini 4 Live 語音 AI 模型，號稱回應速度較前一代快上三倍。",
+          "同步向開發者推出「主動式影像」選項，讓 AI 聊天機器人能夠即時分析相機串流畫面或螢幕內容。"
+        ],
+        "analysis": "Google 透過大幅縮減語音延遲與引入多模態即時視覺互動，持續鞏固其在即時對話與 AI 助理領域的技術領先地位。",
+        "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "related_history": [
+          {
+            "date": "2026-11-30",
+            "title": "Gemini 4 進化關鍵揭祕：靠 RSI 加速，Google DeepMind 團隊實力堅強",
+            "relation": "延續 Google Gemini 4 系列模型的技術演進與效能突破。"
+          }
+        ]
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "亞馬遜於 re:Invent 發表 1.1 兆參數開放權重模型 Ergo，強化企業級 Agent 應用",
+        "bullets": [
+          "亞馬遜在年度大會 AWS re:Invent 上推出首款自家研發的 1.1 兆參數開放權重模型 Ergo。",
+          "旨在協助企業保護內部資料與提示詞免於外洩，並同步推動企業端 AI 代理人應用。"
+        ],
+        "analysis": "亞馬遜藉由開源超大參數模型切入企業自主掌控市場，直接向主流的專有模型業者發起挑戰。",
+        "url": "https://technews.tw/2026/12/02/aws-introduces-amazon-ergo/",
+        "related_history": [
+          {
+            "date": "2026-11-30",
+            "title": "亞馬遜加速布局自研 AI 晶片對外銷售，Trainium3 主打高性價比正面挑戰輝達",
+            "relation": "呼應亞馬遜在 AI 基礎設施與自研模型生態系的全面擴張。"
+          }
+        ]
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "The Verge AI",
+        "title": "OpenAI 將 Dots 代理功能下放 ChatGPT Plus 訂閱戶，月費大降 80 美元",
+        "bullets": [
+          "OpenAI 宣布將原先僅限於 Pro 及企業階級使用的 Dots AI 代理功能，拓展至每月 20 美元的 Plus 訂閱戶。",
+          "同步調整 ChatGPT 行動應用程式設計，新增專屬 Dots 分頁並擴大至歐洲經濟區。"
+        ],
+        "analysis": "此舉象徵 OpenAI 加速推動高階 AI 代理服務的普及化，以更親民的價格搶占消費端與生產力工具市場。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+        "related_history": [
+          {
+            "date": "2026-11-20",
+            "title": "OpenAI 開始向 ChatGPT Plus 付費訂閱用戶開放 Dots 功能",
+            "relation": "延續 OpenAI 逐步擴大 Dots 功能普及範圍的商業布局。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "AWS 擴大自研晶片布局，推出結合 SRAM 技術的 Trainium3SR 推論系統",
+        "bullets": [
+          "亞馬遜在 re:Invent 2026 發表專為 AI 推論設計、結合 SRAM 技術的全新 Trainium3SR 系統。",
+          "全面強化自研晶片版圖，吸引台灣供應鏈與市場高度關注其潛在受惠效應。"
+        ],
+        "analysis": "AWS 持續透過深化自研晶片與系統架構來降低對外部算力的依賴，進一步優化整體 AI 基礎設施的成本結構。",
+        "url": "https://technews.tw/2026/12/02/aws-ai-inference-trainium3sr-potential-supply-chain/",
+        "related_history": [
+          {
+            "date": "2026-11-30",
+            "title": "亞馬遜加速布局自研 AI 晶片對外銷售，Trainium3 主打高性價比正面挑戰輝達",
+            "relation": "延續亞馬遜在 Trainium 系列晶片與推論效能上的升級步伐。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "Anthropic 搶先布局穿戴裝置：Claude 正式登陸 Apple Watch，支援即時語音對話",
+        "bullets": [
+          "Anthropic 推出首款支援 Apple Watch 的 Claude 應用程式，讓用戶能透過手錶進行即時語音互動。",
+          "該功能同時開放免費用戶使用，顯示其積極搶占邊緣與穿戴式 AI 裝置入口的企圖心。"
+        ],
+        "analysis": "在各大廠爭相將 AI 代理推向智慧手錶與眼鏡之際，Anthropic 透過 Apple Watch 率先卡位，拉近與用戶日常互動的距離。",
+        "url": "https://technews.tw/2026/12/02/anthropic-just-released-the-first-claude-app-for-apple-watch/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "The Verge AI",
+        "title": "Meta 擴大 Instagram 與 Facebook 內容規範：全面封殺未標示之逼真 AI 生成影像推薦",
+        "bullets": [
+          "Meta 宣布擴大 AI 標示要求，涵蓋所有可能被誤認為真實照片的逼真影像。",
+          "任何「未標示的寫實 AI 內容」將直接失去在動態牆推薦中曝光的資格，以防堵假訊息擴散。"
+        ],
+        "analysis": "面對生成式 AI 內容氾濫，社群平台正透過更嚴格的演算法過濾與標示義務，試圖遏止視覺類 Deepfake 的負面影響。",
+        "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "OpenAI 最新模型未受人工協助，僅花不到 6 小時全自動攻破英國高強度網路演練場",
+        "bullets": [
+          "英國政府支援的 AI 安全研究機構指出，OpenAI 最新模型在無人工協助下，成功破解國家級安全網路演練場。",
+          "該攻擊過程耗時不到 6 小時、成本僅花費 50 美元，凸顯自主 AI 代理在資安防禦與攻擊上的潛在威脅。"
+        ],
+        "analysis": "這項測試再度敲響資安警鐘，顯示前沿 AI 模型具備高度自主滲透能力，將迫使各界重新評估關鍵基礎設施的防護標準。",
+        "url": "https://infosecu.technews.tw/2026/12/02/openai-latest-model-hacks-uk-secure-network/",
+        "related_history": [
+          {
+            "date": "2026-11-28",
+            "title": "不到 3 小時奪取特權，微軟揭中國與北韓駭客濫用開源 AI 框架 ARTEX",
+            "relation": "呼應近期資安界對於 AI 工具遭到濫用或展現強大自主攻擊能力的關注。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "西門子、輝達與 STULZ 聯手打造 100 MW 資料中心藍圖，電力部署時間最多縮短 50%",
+        "bullets": [
+          "西門子、輝達與冷卻設備商 STULZ 共同推出 100 MW 超大規模 AI 資料中心參考架構。",
+          "透過整合先進電力與冷卻系統，能有效將資料中心的電力部署時間縮短高達 50%。"
+        ],
+        "analysis": "面對 AI 算力暴增帶來的能耗與基建瓶頸，跨產業巨頭正透過標準化參考架構來加速資料中心的建置效率。",
+        "url": "https://technews.tw/2026/12/02/siemens-nvidia-100mw-datacenter-blueprint-power-deployment-50-percent/",
+        "related_history": [
+          {
+            "date": "2026-12-01",
+            "title": "Nvidia AI 工廠邁入模組化時代，鴻海將率先於美國投產 DSX POD",
+            "relation": "延續輝達推動 AI 資料中心模組化與基礎設施效率升級的產業脈絡。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "generated_at": "2026-12-01T22:07:40+08:00",
     "items": [
