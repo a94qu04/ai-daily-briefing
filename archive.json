@@ -1,5 +1,137 @@
 [
   {
+    "date": "2026-12-04",
+    "generated_at": "2026-12-04T07:37:43+08:00",
+    "items": [
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "Google 發表 Gemini 4 Live 與 Live Translate：語音延遲降至 0.39 秒，新增主動式影像辨識",
+        "bullets": [
+          "Google 於 2026 年 12 月 2 日正式推出新一代即時語音模型 Gemini 4 Live 與 Live Translate。",
+          "語音回應延遲大幅降至 0.39 秒，並具備主動式即時影像辨識與多語言同步翻譯能力。",
+          "由 Google DeepMind 團隊操刀，透過 RSI 技術加速推論效能，展現強大端到端即時互動表現。"
+        ],
+        "analysis": "Gemini 4 Live 的推出將即時語音與視覺辨識的互動門檻推向新低，進一步鞏固 Google 在多模態代理人市場的技術領先地位。",
+        "url": "https://technews.tw/2026/12/03/google-says-its-new-gemini-4-voice-model-is-faster/",
+        "related_history": [
+          {
+            "date": "2026-12-03",
+            "title": "Google 發表 Gemini 4 Live 語音模型：反應速度提升三倍，支援主動式即時影像分析",
+            "relation": "延續前一日發布的 Gemini 4 Live 語音模型技術細節，進一步揭露其延遲降至 0.39 秒及新增主動式影像辨識的完整報導。"
+          },
+          {
+            "date": "2026-11-30",
+            "title": "Gemini 4 進化關鍵揭祕：靠 RSI 加速，Google DeepMind 團隊實力堅強",
+            "relation": "探討 Gemini 4 依賴 RSI 技術加速的核心架構背景，與本次發表會的技術突破一脈相承。"
+          }
+        ]
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "傳 Meta 砸數百億美元租 Google TPU，一口氣吃下 Crux AI 明年 75% 算力",
+        "bullets": [
+          "知情人士透露 Meta 正接近與黑石集團支持的 Crux AI 達成大規模算力租賃協議。",
+          "Meta 預計砸下數百億美元，一口氣吃下 Crux AI 明年高達 75% 的 TPU 算力供應。",
+          "此舉顯示科技巨頭在尋求多元化算力供應時，正積極跨越輝達生態系轉向 Google TPU 架構。"
+        ],
+        "analysis": "Meta 大手筆租用 Google TPU 算力反映出 AI 晶片供應鏈的競合轉變，減輕對單一硬體供應商的依賴並擴大基礎設施韌性。",
+        "url": "https://technews.tw/2026/12/03/meta-rents-google-tpus/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "The Verge AI",
+        "title": "Anthropic、OpenAI 等科技巨頭聯合呼籲，要求立即升級後量子密碼標準",
+        "bullets": [
+          "包含 Amazon、Anthropic、Apple、Google、Microsoft、OpenAI 及 Cloudflare 在內的美、歐科技巨頭發表聯合聲明。",
+          "呼籲全球組織迅速採用先進的後量子密碼學（PQC）標準，以應對 AI 演進帶來的密碼破解威脅。",
+          "該項聯合呼籲獲得美國政府相關機構的安全指導背書，引發比特幣等加密資產價格短暫劇烈波動。"
+        ],
+        "analysis": "隨著生成式 AI 模型在密碼學與資安攻防上的潛在威脅加劇，科技巨頭罕見聯手推動後量子防禦，象徵資安合規進入全新備戰狀態。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+        "related_history": []
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "OpenAI 今年估燒掉 450 億美元，現金消耗比原預測高出約八成",
+        "bullets": [
+          "外媒引述內部消息指出，OpenAI 在 2026 年的現金消耗預估將高達 450 億美元。",
+          "此一最新燒錢規模比原先預測的數字高出約 80%，凸顯基礎設施與模型訓練成本正呈指數級增長。",
+          "龐大的資本支出壓力也正考驗 OpenAI 與各大雲端巨頭的長期融資能力與商業化變現速度。"
+        ],
+        "analysis": "AI 龍頭高得驚人的現金消耗速度顯示，當前模型競賽已演變成一場比拚資金底氣的消耗戰，對整體市場的資本配置形成重大壓力。",
+        "url": "https://finance.technews.tw/2026/12/03/openai-expects-to-burn-45bn-in-cash-this-year/",
+        "related_history": [
+          {
+            "date": "2026-11-07",
+            "title": "OpenAI 估值達 1.25 兆美元，Anthropic 搶進 IPO，AI 巨頭如何面對資本市場？",
+            "relation": "延續市場對 OpenAI 與 Anthropic 等頂尖 AI 巨頭高估值與鉅額資金消耗的財務關注。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "電網還沒到位？AI 資料中心走向先發電、後併網，攜手能源商自立門戶",
+        "bullets": [
+          "面對美國傳統電網建設速度趕不上 AI 資料中心擴建需求，Vistra 與 Diamondback 等能源開發商紛紛推出因應解方。",
+          "資料中心開發商開始轉向「先發電、後併網」模式，甚至考慮自建專用發電廠或採用退役設備。",
+          "此一現象反映出電力短缺已成為制約 AI 算力規模化的最大瓶頸，促使科技與能源產業深度綁定。"
+        ],
+        "analysis": "電力基礎設施的建置周期成為 AI 成長的關鍵賽點，資料中心走向獨立發電顯示能源自主已是科技巨頭擴張不可或缺的戰略布局。",
+        "url": "https://technews.tw/2026/12/03/ai-data-centers-generate-own-power-grid-not-ready/",
+        "related_history": [
+          {
+            "date": "2026-11-04",
+            "title": "電網等待期過長，資料中心建商轉向採用退役噴射引擎應急發電",
+            "relation": "延續先前電網不足導致資料中心尋求替代發電方案的產業發展趨勢。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "AI 代理加速資安攻防，駭客鎖定漏洞最快僅需 87 秒，企業資安拉警報",
+        "bullets": [
+          "AWS 與微軟威脅情報團隊相繼在資安座談中指出，攻擊者正大規模借助 AI 代理發動自動化滲透。",
+          "駭客掃描並鎖定系統漏洞的速度最快僅需 87 秒，甚至在 13 分鐘內便成功攻陷電信服務商伺服器。",
+          "專家警告多數企業在部署 Agentic AI 時嚴重缺乏專屬的身分安全與存取權限控管工具。"
+        ],
+        "analysis": "自主 AI 代理在雙面刃效應下被駭客用於極速攻擊，迫使企業資安治理必須從傳統防禦全面升級為針對 AI 代理身分的即時監控。",
+        "url": "https://infosecu.technews.tw/2026/12/03/ai-agents-accelerate-cybersecurity-hackers-target-vulnerabilities-87-seconds/",
+        "related_history": [
+          {
+            "date": "2026-11-24",
+            "title": "Amazon 資安團隊警訊：駭客出動自主 AI 代理「Cairn」，11 分鐘內攻陷大學伺服器",
+            "relation": "呼應先前資安團隊針對駭客利用自主 AI 代理快速攻陷機構伺服器的持續性防禦隱患。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "美光預警 2027 至 2028 年記憶體供給更吃緊：HBM 與長約鎖死 DRAM 產能",
+        "bullets": [
+          "美光執行長桑賈伊·梅洛特拉在瑞銀科技大會上預警，2027 至 2028 年記憶體市場供應將更形吃緊。",
+          "儘管部分消費性 NAND 合約價下跌，但高頻寬記憶體（HBM）與長期合約已將上游 DRAM 產能全面鎖死。",
+          "記憶體短缺與成本攀升連帶對個人電腦及伺服器產業鏈的零組件布局帶來顯著壓力。"
+        ],
+        "analysis": "AI 伺服器對 HBM 及高階 DRAM 的龐大胃口正磁吸整體記憶體產能，導致傳統終端硬體面臨嚴峻的供應鏈擠壓與成本上升考驗。",
+        "url": "https://technews.tw/2026/12/03/memory-market/",
+        "related_history": [
+          {
+            "date": "2026-11-28",
+            "title": "台積電 3 奈米與 CoWoS 雙重吃緊，AI 產能爭奪戰白熱化",
+            "relation": "呼應 AI 產業鏈從先進製程、先進封裝一路蔓延至高階記憶體產能全面吃緊的結構性現況。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "generated_at": "2026-12-03T03:57:45+08:00",
     "items": [
