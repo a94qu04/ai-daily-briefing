@@ -1,5 +1,146 @@
 [
   {
+    "date": "2026-12-06",
+    "generated_at": "2026-12-06T13:41:21+08:00",
+    "items": [
+      {
+        "category": "政策法規與資安隱私",
+        "source": "The Verge AI",
+        "title": "OpenAI 與 Anthropic 共同發表聲明，指出網際網路底層密碼學發現弱點",
+        "bullets": [
+          "OpenAI 與 Anthropic 聯合發布聲明，表示雙方獨立識別出支撐網際網路安全的密碼學基礎數學系統存在弱點。",
+          "兩家公司強調這些安全隱憂是內嵌於現行密碼系統的數學特性中，並已立即向美國政府通報。",
+          "聯邦安全機構對此展開關注，不過業者也對外說明這些發現目前尚不構成立即性的巨大威脅。"
+        ],
+        "analysis": "頂尖 AI 實驗室的聯合警示凸顯了 AI 在逆向工程與密碼學分析上的極端能力，這將迫使全球加速推進後量子密碼學的防線佈建。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "related_history": [
+          {
+            "date": "2026-12-04",
+            "title": "八大科技巨頭聯合呼籲防禦 AI 密碼破譯，推動緊急升級後量子加密防線",
+            "relation": "延續日前科技巨頭對 AI 密碼破譯風險的示警，此次 OpenAI 與 Anthropic 進一步公開具體發現的密碼學系統弱點。"
+          },
+          {
+            "date": "2026-12-05",
+            "title": "Anthropic 論文並未破解 RSA 加密，惟 AI 發展加速科技業轉向後量子密碼",
+            "relation": "呼應先前關於密碼學安全的研究討論，展現頂尖 AI 模型對當前網路基礎加密架構帶來的潛在威脅。"
+          }
+        ]
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "TechCrunch AI",
+        "title": "YouTube 宣布自訂閱分潤中剔除「全 AI 生成」音樂曲目",
+        "bullets": [
+          "YouTube 調整平台政策，宣佈將「全 AI 生成」的音樂曲目自付費訂閱者的分潤機制中排除。",
+          "此舉雖然未直接在平台上全面下架或完全剝奪廣告營利，但大幅限縮了純 AI 生成內容的商業變現空間。",
+          "此政策反映出串流平台面對版權爭議與大量自動化生成內容湧入時，正積極調整創作者經濟的分配原則。"
+        ],
+        "analysis": "隨著 AI 生成音樂氾濫，影音平台透過砍斷訂閱分潤來維護真人創作者權益，將重塑 AIGC 音樂產業的商業模式與變現誘因。",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "related_history": []
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "TechCrunch AI",
+        "title": "輝達執行長黃仁勳於國會閉門聽證會中頻繁以「不記得」與「不知道」回應",
+        "bullets": [
+          "輝達執行長黃仁勳在美國國會的閉門聽證會中，面對跨黨派議員質詢時表現備受關注。",
+          "相關報導指出其在詢問過程中密集重複表達「我記不得」與「我不知道」，成為聽證會焦點。",
+          "此場聽證會主要聚焦於晶片合規、出口管制以及先前引發業界震撼的高層離職與復職風波。"
+        ],
+        "analysis": "面對嚴格的國會審查與地緣政治壓力，科技巨頭領導人的法庭與聽證應對策略不僅牽動公司治理，也成為政策監管的重要風向球。",
+        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "related_history": [
+          {
+            "date": "2026-12-04",
+            "title": "輝達聽證會黃仁勳面臨跨黨派嚴厲質詢，晶片走私與合規問題成攻防焦點",
+            "relation": "直接延續黃仁勳出席國會聽證會接受跨黨派質詢的後續動態與媒體報導。"
+          },
+          {
+            "date": "2026-11-30",
+            "title": "輝達執行長黃仁勳本週將赴美國國會聽證，就離職風波與出口管制接受質詢",
+            "relation": "呼應先前預告黃仁勳將前往美國國會接受聽證調查的既定行程。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "The Verge AI",
+        "title": "Odyssey 執行長 Oliver Cameron 於 AWS re:Invent 暢談世界模型與機器人訓練",
+        "bullets": [
+          "Odyssey 執行長 Oliver Cameron 在 AWS re:Invent 大會的直播節目中，分享公司如何透過世界模型來控制真實世界的機器人與機械裝置。",
+          "該公司聚焦於打造能理解物理定律的 AI 系統，期盼能加速自動駕駛與實體自動化應用的落地。",
+          "此技術結合了過往自駕車研發的經驗，正在跨足更廣泛的機器人通用控制領域。"
+        ],
+        "analysis": "隨著世界模型逐漸成熟，AI 正從純數位軟體世界加速跨入實體自動化，成為推動人形機器人與工業自動化的關鍵基礎設施。",
+        "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "台積電亞利桑那州第五座晶圓廠動土，魏哲家幽默笑稱設備供應吃緊",
+        "bullets": [
+          "台積電於美國時間 4 日在亞利桑那州舉行象徵性動土典禮，宣佈啟動興建第五座先進半導體製造晶圓廠與南方擴建廠區。",
+          "總裁魏哲家在談及供應鏈短缺與擴產挑戰時，幽默點名三大設備商，呼籲業界先向設備商尋求支援。",
+          "此舉展現台積電在美國持續加碼投資的強大企圖心，同時也反映出全球先進製程與設備產能高度吃緊的現況。"
+        ],
+        "analysis": "台積電美廠持續擴建不僅凸顯地緣政治下的全球佈局，先進製程與供應鏈的極度緊繃也再次印證 AI 晶片需求依舊強勁。",
+        "url": "https://technews.tw/2026/12/05/tsmc-cc-wei-talk-about-the-supply-chain-shortage/",
+        "related_history": [
+          {
+            "date": "2026-12-05",
+            "title": "台積電美廠加碼至 2,650 億美元，亞利桑那州啟動第五座晶圓廠動土",
+            "relation": "直接延續台積電亞利桑那州第五廠動土與美廠投資加碼的最新產業動態。"
+          },
+          {
+            "date": "2026-11-28",
+            "title": "台積電 3 奈米與 CoWoS 雙重吃緊，AI 產能爭奪戰白熱化",
+            "relation": "呼應台積電先進製程與整體供應鏈長期處於供不應求狀態的市場背景。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "輝達執行長黃仁勳將於 12 月 10 日再度赴國會出席眾議院情報委員會閉門聽證",
+        "bullets": [
+          "據外媒報導，輝達執行長黃仁勳已同意再度出席美國國會聽證會。",
+          "預計將於 12 月 10 日赴眾議院情報委員會接受進一步的閉門質詢。",
+          "此系列聽證會持續針對晶片合規、出口管制政策及產業競爭等敏感議題進行跨黨派調查。"
+        ],
+        "analysis": "美國國會對半導體龍頭的密集聽證顯示，AI 晶片已被視為國家安全的核心戰略物資，跨黨派監管力道短期內絕無鬆懈可能。",
+        "url": "https://technews.tw/2026/12/05/jensen-huang-1210-congress/",
+        "related_history": [
+          {
+            "date": "2026-12-04",
+            "title": "輝達聽證會黃仁勳面臨跨黨派嚴厲質詢，晶片走私與合規問題成攻防焦點",
+            "relation": "延續日前國會聽證會的調查脈絡，黃仁勳將再度出席後續的眾議院情報委員會閉門聽證。"
+          },
+          {
+            "date": "2026-11-30",
+            "title": "輝達執行長黃仁勳本週將赴美國國會聽證，就離職風波與出口管制接受質詢",
+            "relation": "呼應國會針對輝達高層異動與出口合規進行的一系列密集調查行程。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "The Verge AI",
+        "title": "紐約布魯克林藝術空間因承辦 Palantir 假期派對面臨強烈反彈並公開致歉",
+        "bullets": [
+          "位於布魯克林 Red Hook 的非營利藝術場館 Pioneer Works 因承辦 Palantir 的假期派對，引發當地藝術家與駐場社群的強烈不滿與抗議。",
+          "面對龐大輿論壓力，該場館被迫公開道歉，並取消了原定的 Press Play 文學藝術節活動。",
+          "此事件凸顯了科技企業特別是涉足國防與 AI 資料監控領域的廠商，在跨界贊助或舉辦活動時面臨嚴峻的社會與文化阻力。"
+        ],
+        "analysis": "AI 國防承包商的社會形象爭議正外溢至藝文界，反映出民間社群對於軍事科技與資料監控應用的高度戒心與反彈。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+        "related_history": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "generated_at": "2026-12-05T13:54:11+08:00",
     "items": [
