@@ -1,5 +1,139 @@
 [
   {
+    "date": "2026-12-07",
+    "generated_at": "2026-12-07T14:02:30+08:00",
+    "items": [
+      {
+        "category": "商業與市場動態",
+        "source": "TechCrunch AI",
+        "title": "AI 應用建置新創 Anything 宣布關閉服務 建議用戶轉移至競爭對手 Replit",
+        "bullets": [
+          "成立僅數年、估值曾達 1 億美元的 AI 應用建置新創 Anything 宣布將停止旗下 AI 應用建立工具營運。",
+          "Anything 官方向用戶發出通知，建議其開發者與客戶全面遷移至競爭對手 Replit 的平台。"
+        ],
+        "analysis": "這反映出無程式碼與 AI 輔助開發（Vibe-coding）領域競爭極度激烈，在大型語言模型與原生開發工具迅速普及下，缺乏足量生態護城河的中小型 AI 新創面臨生存與洗牌壓力。",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "related_history": [
+          {
+            "date": "2026-11-15",
+            "title": "AI 淘汰名冊：盤點未達預期或終止營運的 AI 專案與新創公司",
+            "relation": "延續 AI 產業退場潮脈絡，展現市場高度競爭下再有高估值 AI 新創終止服務。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "TechCrunch AI",
+        "title": "喜劇節目 SNL 惡搞黃仁勳國會聽證會 跨黨派嚴厲質詢成熱門大眾文化話題",
+        "bullets": [
+          "美國知名綜藝節目《週六夜現場》（SNL）最新一期對輝達執行長黃仁勳近期出席參議院聽證會進行惡搞與諷刺。",
+          "喜劇演員重現國會議員就晶片出口管制與合規問題進行跨黨派質詢，以及黃仁勳在聽證會上的應答場面。"
+        ],
+        "analysis": "黃仁勳參議院聽證會演變成大眾文化話題，顯示輝達晶片出口管制與合規風波已超越科技產業範疇，擴大成為全美政經與社會關注焦點。",
+        "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+        "related_history": [
+          {
+            "date": "2026-12-06",
+            "title": "輝達執行長黃仁勳於國會閉門聽證會中頻繁以「不記得」與「不知道」回應",
+            "relation": "SNL 惡搞題材即取材自黃仁勳日前出席參議院閉門聽證會時的應答與攻防。"
+          },
+          {
+            "date": "2026-12-04",
+            "title": "輝達聽證會黃仁勳面臨跨黨派嚴厲質詢，晶片走私與合規問題成攻防焦點",
+            "relation": "該報導記錄了黃仁勳接受跨黨派質詢的核心背景，成為喜劇節目改編的素材來源。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "TechCrunch AI",
+        "title": "美國司法部長 Todd Blanche 為輝達辯護 認為公司並未涉及任何犯罪行為",
+        "bullets": [
+          "美國司法部長 Todd Blanche 於多個週日新聞節目公開受訪，為陷入出口管制疑雲的輝達進行辯護。",
+          "Blanche 表示根據目前調查狀況，他不認為輝達在晶片出口或監管合規過程中涉及任何違法犯罪行為。"
+        ],
+        "analysis": "司法部長的公開聲明暫時減輕了市場對輝達面臨刑事起訴的疑慮，然而美國國會對 AI 晶片流向與出口合規的監督力道預計仍將持續增強。",
+        "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "related_history": [
+          {
+            "date": "2026-12-05",
+            "title": "董事會調查出口管制疑雲，輝達延後發布季度財報並列高層疏失",
+            "relation": "司法部長的聲明回應了輝達內部調查與出口管制疑雲所帶來的法律風險疑慮。"
+          },
+          {
+            "date": "2026-12-04",
+            "title": "輝達聽證會黃仁勳面臨跨黨派嚴厲質詢，晶片走私與合規問題成攻防焦點",
+            "relation": "司法部長就國會聽證會發起的晶片合規與走私質詢進行法務視角的澄清。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "The Verge AI",
+        "title": "蘋果傳擬打造 AI Agent 專屬應用商店 擴大 Siri 自動化代理生態圈",
+        "bullets": [
+          "彭博社報導指出，蘋果正規劃為 AI Agent（AI 代理）於 App Store 設立專屬分頁或商店專區。",
+          "此舉旨在加速 Siri 轉型為具備自主執行能力的 AI 助理，並讓第三方服務擴充套件能更緊密地整合至蘋果生態系中。"
+        ],
+        "analysis": "若蘋果成功建立 AI 代理應用商店，將重新定義行動端軟體分發模式，讓用戶能透過 Siri 呼叫各類第三方代理完成跨應用任務，奠定其在 Agent 時代的平台優勢。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "related_history": [
+          {
+            "date": "2026-11-08",
+            "title": "蘋果正加速讓 Siri 具備代理人能力",
+            "relation": "建立 AI 代理商店為蘋果加速 Siri 代理人能力布局的進階戰略舉措。"
+          },
+          {
+            "date": "2026-11-25",
+            "title": "蘋果傳裁撤舊 Siri 架構團隊，次世代生成式 AI 語音助理延至 2027 年底問世",
+            "relation": "揭示蘋果在重組 Siri 架構之際，同步規劃未來的 AI Agent 生態系商業模式。"
+          }
+        ]
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "TechCrunch AI",
+        "title": "Pangram 執行長坦言 AI 偵測器並非萬無一失 呼籲界定技術局限性",
+        "bullets": [
+          "AI 內容偵測新創 Pangram 執行長 Max Spero 公開表示，各界不應將該公司的 AI 檢測工具視為「絕不出錯」。",
+          "Spero 強調過度依賴單一 AI 偵測器作為審查絕對標準是錯誤的，工具應作為輔助判斷而非終局結論。"
+        ],
+        "analysis": "由偵測工具開發者親自指出 AI 檢測的誤判風險與技術極限，凸顯出單靠機器演算法防範生成內容的不足，產業亟需結合數位水印與多元驗證體系。",
+        "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "related_history": [
+          {
+            "date": "2026-11-22",
+            "title": "MIT 與康乃爾開發「測試時調適」技術，讓 AI 文字偵測器準確率衝破九成",
+            "relation": "反映學術界持續推升偵測精準度的同時，業界對現行 AI 偵測工具可靠度的務實反思。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "The Verge AI",
+        "title": "YouTube 宣布取消純 AI 生成音樂分潤 推出聲線模仿檢測工具防範侵權",
+        "bullets": [
+          "YouTube 宣布將於全平台取消「全 AI 生成音樂」的廣告分潤，跟進 Tidal 與 Deezer 的版權保護措施。",
+          "YouTube 同步推出全新的聲音肖像檢測工具（Likeness Detection），用於精準標記與攔截未授權複製藝人聲線的 AI 影片。"
+        ],
+        "analysis": "大型串流平台聯手打擊純 AI 音樂分潤並引進肖像保護機制，將顯著降低自動化 AI 創作的商業變現誘因，加速規範生成式 AI 音樂的版權秩序。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+        "related_history": [
+          {
+            "date": "2026-12-06",
+            "title": "YouTube 宣布自訂閱分潤中剔除「全 AI 生成」音樂曲目",
+            "relation": "本報導進一步補充 YouTube 推出聲線模仿檢測工具以及跟進全球串流平台打擊 AI 音樂的具體細節。"
+          },
+          {
+            "date": "2026-11-25",
+            "title": "串流音樂平台 Tidal 下月起全面禁播 AI 生成音樂，預計下架近 3,000 萬首曲目",
+            "relation": "YouTube 的分潤政策調整係響應此前 Tidal 等音樂串流平台所發起的打擊純 AI 音樂陣營。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "generated_at": "2026-12-06T13:41:21+08:00",
     "items": [
