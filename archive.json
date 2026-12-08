@@ -1,5 +1,158 @@
 [
   {
+    "date": "2026-12-08",
+    "generated_at": "2026-12-08T17:42:59+08:00",
+    "items": [
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "輝達、微軟與 OpenAI 結盟，推動跨平台 AI 代理資料互通標準",
+        "bullets": [
+          "輝達、微軟、OpenAI 與 Notion 等業者合作籌組新聯盟，推動跨平台 AI 代理（AI Agent）溝通協定。",
+          "聯盟將採用「可互通情境」（Interoperable Context）標準，允許不同平台的 AI 代理共享技能、外掛與指令。",
+          "此舉旨在避免 AI 代理工具形成封閉孤島，加速企業與個人代理自動化應用的生態系整合。"
+        ],
+        "analysis": "跨平台代理互通標準的建立，標誌著 AI 發展從單一模型競爭轉向代理生態系的協同合作，有助於降低企業部署多代理系統的整合成本。",
+        "url": "https://technews.tw/2026/12/08/nvidia-microsoft-and-openai-team-up-to-connect-ai-agents/",
+        "related_history": [
+          {
+            "date": "2026-11-21",
+            "title": "微軟聯合跨產業機構發起 AI 透明度倡議，建立模型與代理安全信任規範",
+            "relation": "延續微軟推動跨機構 AI 代理安全與合作規範的產業策略布局。"
+          }
+        ]
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "AI 程式開發新創 Cognition 獲逾 30 億美元融資，估值半季翻三倍達 780 億美元",
+        "bullets": [
+          "自主 AI 程式代理 Devin 開發商 Cognition 完成新一輪逾 30 億美元融資，公司估值達到 780 億美元。",
+          "Cognition 估值在短短半季內翻升三倍，反映資本市場對 AI 自動化寫程式與 Agent 軟體工程師的高度追捧。",
+          "資金將用於持續擴展軟體工程代理之基礎模型能力，並加速拓展企業級客戶市場。"
+        ],
+        "analysis": "Cognition 估值暴漲證明 AI 程式開發工具已從實驗性產品晉升為極具商業變現力的核心賽道，正深遠重塑軟體開發產業流程。",
+        "url": "https://finance.technews.tw/2026/12/08/ai-coding-startup-cognition-valued-at-78-billion-in-new-round/",
+        "related_history": [
+          {
+            "date": "2026-11-04",
+            "title": "AI 代理生成程式碼速度超越極限，OpenAI 與 Anthropic 雙雙自研 Git 管理後端",
+            "relation": "反映 AI 程式代理研發熱潮升溫，驅動創投對相關軟體開發新創持續大舉押注。"
+          }
+        ]
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "Cohere 發表全新語音辨識模型 Transcribe 2，登上 Hugging Face 開放模型榜首",
+        "bullets": [
+          "Cohere 推出新一代語音轉文字模型 Transcribe 2，顯著降低轉錄字詞錯誤率（WER）。",
+          "該模型登頂 Hugging Face 開放語音模型評測，並同步推出輕量化的 Nano 版本。",
+          "模型內建語音淨化模式，能有效濾除背景雜訊與口吃，特別適合口述聽寫與會議記錄場景。"
+        ],
+        "analysis": "Cohere 在開放語音模型領域的突破，顯示出高精準度與低延遲的語音辨識已成為多模態 AI 代理落地應用的重要基礎建置。",
+        "url": "https://technews.tw/2026/12/08/cohere-introduces-transcribe-2/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "韓國國家 AI 資料中心遭駭客入侵，輝達 GPU 驅動程式漏洞疑成破口",
+        "bullets": [
+          "韓國雲端服務商 NHN Cloud 證實，位於光州的國家級 AI 資料中心遭到未授權網路攻擊。",
+          "初步調查顯示，駭客疑似利用輝達 GPU 繪圖處理器驅動程式的未知漏洞作為入侵切入點。",
+          "相關單位已緊急修補漏洞並進行系統清查，事件引發各界對關鍵 AI 算力基建安全防護的高度關注。"
+        ],
+        "analysis": "隨著國家級 AI 算力基礎設施成為戰略要地，底層硬體與驅動程式漏洞的資安威脅層級大幅提升，企業與政府需加強零信任架構防衛。",
+        "url": "https://infosecu.technews.tw/2026/12/08/south-korea-ai-center-hacked-nvidia-gpu-vulnerability/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "紐約時報向聯邦法院提起訴訟，指控馬斯克旗下 SpaceXSI 未經授權抓取新聞訓練 AI",
+        "bullets": [
+          "《紐約時報》於舊金山聯邦法院對馬斯克旗下的 AI 公司 SpaceXSI 提告侵犯著作權。",
+          "訴狀指出，SpaceXSI 未獲得授權或支付費用，大量擷取紐時新聞報導資料進行大語言模型訓練。",
+          "這是媒體巨頭與科技大廠圍繞 AI 訓練資料授權與著作權邊界的最新法律戰。"
+        ],
+        "analysis": "新聞出版業者與 AI 開發商之間的版權爭端持續蔓延，預示著未授權資料訓練的法律風險升級，授權合作將成為必然趨勢。",
+        "url": "https://technews.tw/2026/12/08/the-new-york-times-sues-spacexs-a-i-unit-for-copyright-infringement/",
+        "related_history": [
+          {
+            "date": "2026-11-03",
+            "title": "紐約時報等新聞巨頭起訴 Brave 瀏覽器，指控其未經授權擷取內容餵給 AI",
+            "relation": "為紐約時報維護新聞內容著作權、起訴科技業者未授權訓練 AI 的最新訴訟。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "英國政府挹注 63 億台幣採購本土 AI 晶片，擔任新創首位大客戶",
+        "bullets": [
+          "英國政府宣布頒發總值 1.468 億英鎊（約新台幣 62.85 億元）的合約給三家本土 AI 晶片新創公司。",
+          "受惠業者包含 Fractile、Olix 及 Lumai，政府將作為首位客戶直接預採購其晶片產品。",
+          "政策旨在降低對美國晶片巨頭的過度依賴，培育歐洲本土的 AI 算力硬體產業鏈。"
+        ],
+        "analysis": "歐洲國家正加速推動「晶片自主」與主權算力策略，透過政府採購直接拉動本土晶片新創的技術落地與商業化進程。",
+        "url": "https://technews.tw/2026/12/08/uk-awards-146-8m-in-ai-chip-contracts-to-fractile-olix-and-lumai/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "歐盟理事會通過 AI 監管沙盒共同原則，德國將於 2027 年春季率先啟動國家沙盒",
+        "bullets": [
+          "歐盟理事會通過「監管沙盒共同原則」建議案，旨在減少企業在歐洲市場拓展時面臨的法規合規障礙。",
+          "德國政府響應政策，預計於 2027 年春季率先成立國家級 AI 監管沙盒，提供創新產品合規測試環境。",
+          "沙盒將為 AI 新創與企業提供可預期的監管試驗場，加速符合 EU AI Act 要求的技術落地。"
+        ],
+        "analysis": "監管沙盒的建立展現歐盟在嚴格監管下試圖兼顧創新鼓勵的政策平衡，有助於降低企業合規成本並加速 AI 應用推廣。",
+        "url": "https://technews.tw/2026/12/08/eu-common-principles-germany-national-ai-regulatory-sandbox/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "CrowdStrike 揭露駭客利用 AI 代理，5 天內連續入侵三家企業 SSO 單一登入系統",
+        "bullets": [
+          "資安業者 CrowdStrike 警告，有攻擊者利用 AI 工具在五天內連攻三家企業的 SSO 單一登入系統。",
+          "AI 代理能夠從前幾次攻擊經驗中自主學習並修正策略，偽造登入憑證的技巧一次比一次精進。",
+          "這是首次觀察到自動化 AI 代理直接參與新型態進階持續性威脅（APT）攻擊的實例。"
+        ],
+        "analysis": "AI 代理被惡意工具化將大幅降低網路攻擊門檻與防禦反應時間，企業安全架構必須盡快導入自適應 AI 防禦機制。",
+        "url": "https://infosecu.technews.tw/2026/12/08/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/",
+        "related_history": [
+          {
+            "date": "2026-11-24",
+            "title": "Amazon 資安團隊警訊：駭客出動自主 AI 代理「Cairn」，11 分鐘內攻陷大學伺服器",
+            "relation": "進一步揭示自主 AI 代理遭駭客武器化、發動高速進階攻擊的真實資安風險。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "阿里巴巴發表影音生成模型 Happy Wan，全力搶攻 AI 短劇與動漫市場",
+        "bullets": [
+          "阿里巴巴宣布推出全新 AI 影片生成模型 Happy Wan，具備高度連貫的鏡頭畫面與角色生成能力。",
+          "該模型主要針對中國與海外興起的 AI 短劇、微短劇以及動漫短劇製作需求進行深度優化。",
+          "阿里企圖藉由生成式 AI 工具降低影視內容創作門檻，打造新一代數位娛樂內容生態圈。"
+        ],
+        "analysis": "生成式 AI 影片模型迅速商品化，使得 AI 短劇成為娛樂產業新風口，並推動數位內容產業鏈的自動化革新。",
+        "url": "https://technews.tw/2026/12/08/alibaba-happy-wan/",
+        "related_history": [
+          {
+            "date": "2026-11-22",
+            "title": "微短劇新創公司引進肖像權授權模式，好萊塢演員提供 AI 數位分身授權",
+            "relation": "凸顯 AI 技術快速導入短劇內容創作，加速影視娛樂產業數位轉型。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "generated_at": "2026-12-07T14:02:30+08:00",
     "items": [
