@@ -1,5 +1,121 @@
 [
   {
+    "date": "2026-12-10",
+    "generated_at": "2026-12-10T20:52:06+08:00",
+    "items": [
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "中國送四隻小鼠上太空，完成全球首次軌道「無線腦機介面」實驗",
+        "bullets": [
+          "中國將四隻小鼠送入太空軌道以研究微重力對大腦的影響，其中兩隻成功植入無線腦機介面。",
+          "此項實驗由《南華早報》報導，為全球首次在太空軌道中完成的無線腦機監測實驗。",
+          "研究團隊藉此評估微重力環境對神經訊號傳輸與生物體的實質影響。"
+        ],
+        "analysis": "此項實驗象徵著腦機介面技術從地面走向太空應用的一大步，未來有望結合 AI 數據分析，在極端環境下解碼大腦神經活動。",
+        "url": "https://technews.tw/2026/12/10/china-sends-mice-space-wireless-brain-monitoring/",
+        "related_history": []
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "Anthropic 推出 Claude Explore 頁面，讓團隊取用同事打造的 AI 小工具",
+        "bullets": [
+          "Anthropic 美國時間 9 日宣布推出 Claude「Explore」頁面。",
+          "該功能允許團隊內部取用與分享同事所打造的各類 AI 小工具與應用成品。",
+          "有助於企業內部推動協作，將員工自製的生成式 AI 應用推向規模化落地。"
+        ],
+        "analysis": "透過內部 Showroom 機制，Anthropic 正在強化企業協作黏著度，讓 Claude 不只是個人聊天工具，更成為團隊知識與應用的共享平台。",
+        "url": "https://technews.tw/2026/12/10/anthropics-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps/",
+        "related_history": []
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "技鋼自有算力中心啟用，技嘉集團跨足 GPU 算力租賃市場",
+        "bullets": [
+          "技嘉集團旗下技鋼科技宣布，位於新北市土城的首座自有算力中心 Giga Computing 正式啟用。",
+          "AI 伺服器業者正加速向下游算力服務市場延伸，搶攻龐大的 GPU 算力租賃商機。",
+          "此舉讓技嘉從單純的硬體製造商，轉型為具備算力基礎設施營運能力的服務商。"
+        ],
+        "analysis": "面對全球 AI 算力需求居高不下，硬體廠向下整合建置自有算力中心，有助於搶攻在地化與彈性租賃的市場紅利。",
+        "url": "https://technews.tw/2026/12/10/giga-computing-computing-power-center/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "駭客用 AI 框架 ARTEX 自動串接攻擊鏈，FBI 警告：最快 3 小時就外洩資料",
+        "bullets": [
+          "美國聯邦調查局（FBI）9 日發出警告，指 AI 正在大幅加快網路入侵的速度。",
+          "駭客利用開源 AI 框架 ARTEX 自動化串接攻擊鏈，部分攻擊從系統滲透到資料外洩僅需 3 小時。",
+          "資安防線面臨前所未有的自主化威脅，企業傳統的防禦應變時間被大幅壓縮。"
+        ],
+        "analysis": "生成式 AI 與自動化框架被黑帽駭客濫用，使資安防禦正式進入以「秒或小時」計算的高強度對抗時代。",
+        "url": "https://infosecu.technews.tw/2026/12/10/fbi-warning-ai-compresses-cyberattack-timeline-data-exfiltration-3-hours/",
+        "related_history": [
+          {
+            "date": "2026-11-28",
+            "title": "不到 3 小時奪取特權，微軟揭中國與北韓駭客濫用開源 AI 框架 ARTEX",
+            "relation": "延續先前微軟對於 ARTEX 框架威脅的揭露，FBI 於今日正式發出全面警告，凸顯 AI 自動化攻擊鏈對企業資安帶來的緊迫危機。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "OpenAI 公布 ChatGPT 單次查詢耗能，少數重度任務拉高平均近九倍",
+        "bullets": [
+          "OpenAI 於美國時間 9 日發表技術報告，首度公開 ChatGPT 與 Codex 單次查詢的電力、用水與碳足跡數據。",
+          "報告指出，少數高強度的重度查詢任務將整體平均耗能拉高了將近九倍。",
+          "隨著 AI 代理與複雜推理任務普及，資料中心的能耗與環境永續議題再度引發高度關注。"
+        ],
+        "analysis": "公開單次查詢耗能有助於推動產業透明化，但也凸顯出高階 AI 推論模型在追求效能的同時，正對全球電網與水資源帶來沉重負荷。",
+        "url": "https://technews.tw/2026/12/10/openai-power-users-are-driving-up-water-and-energy-use/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "ChatGPT 暴力防護升級，OpenAI 推主動干預新制：異常即警示、最重永久停權",
+        "bullets": [
+          "OpenAI 於 9 日宣布在 ChatGPT 中導入全新的安全干預與暴力防護機制。",
+          "針對對話中出現持續且令人擔憂的暴力傾向或違規意圖，系統將進行主動干預、即時警示並終止對話。",
+          "嚴重違規者的帳戶存取權限將遭到暫停甚至永久停權，以降低 AI 被濫用於危害他人安全的風險。"
+        ],
+        "analysis": "面對日益嚴峻的生成式 AI 安全與防虐防暴挑戰，平台業者正從被動審查轉為採取主動介入與高強度封鎖的強硬手段。",
+        "url": "https://technews.tw/2026/12/10/chatgpt-brute-force-protection-mechanism/",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "Meta Muse 助理在台上線，透過好友邀請賺取 token 額度",
+        "bullets": [
+          "Meta 個人 AI 代理「Muse」繼登陸歐盟後，於 10 日正式宣布在台灣上線。",
+          "使用者能透過對話方式說出想達成的任務，並能藉由邀請好友來賺取額外的 token 使用額度。",
+          "此舉讓 Meta 的 AI 助理更深入台灣使用者的日常通訊與社群互動情境中。"
+        ],
+        "analysis": "Meta 透過社群網絡的病毒式邀請機制推廣 AI 代理，有助於降低用戶門檻，在競爭激烈的個人助理市場中快速擴大市佔。",
+        "url": "https://technews.tw/2026/12/10/meta-launches-muse-agent-in-taiwan/",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "Google 量子電腦首度進駐大學校園，MIT 新實驗室 2028 年啟用",
+        "bullets": [
+          "麻省理工學院（MIT）9 日宣布，將在校內新建的量子系統實驗室安置一台 Google 量子電腦。",
+          "該實驗室預計於 2028 年正式啟用，為全球少數將頂尖量子硬體直接導入高等學府的合作案。",
+          "此舉將結合產學研發能量，加速量子運算與 AI 演算法結合的底層突破。"
+        ],
+        "analysis": "Google 將量子運算硬體推進大學校園，有助於培養下一代量子與 AI 跨領域人才，並為未來超越經典算力的運算瓶頸預作準備。",
+        "url": "https://technews.tw/2026/12/10/mit-to-site-a-google-quantum-computer-at-its-new-quantum-systems-laboratory/",
+        "related_history": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "generated_at": "2026-12-09T17:30:15+08:00",
     "items": [
