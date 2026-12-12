@@ -1,5 +1,157 @@
 [
   {
+    "date": "2026-12-12",
+    "generated_at": "2026-12-12T21:35:54+08:00",
+    "items": [
+      {
+        "category": "模型與技術突破",
+        "source": "The Verge AI",
+        "title": "OpenAI 發布 GPT-6.3 Astra 旗艦模型，原生支援影音多模態理解",
+        "bullets": [
+          "OpenAI 推出新一代旗艦模型 GPT-6.3 Astra，首度具備原生感知與理解影音內容的能力，無須預先將影音轉為文字或靜態圖像。",
+          "該模型直接處理視覺動態與音訊節奏，大幅減少資料轉換過程中的資訊損失，並同步降低推論延遲。",
+          "原生多模態架構大幅提升了複雜情境下對影片畫面細節與聲音語氣的綜合分析能力。"
+        ],
+        "analysis": "原生多模態架構消除了過去影音拆解的運算損耗，將大幅推進即時影音對話代理與自動化影片理解應用的落地進程。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "related_history": [
+          {
+            "date": "2026-11-02",
+            "title": "麻省理工學院利用 GPT-6 Astra 直接編輯 Qwen 開源權重，大幅提升數學推論能力",
+            "relation": "延續 GPT-6 Astra 模型的技術發展脈絡，先前學術機構已針對該系列模型進行實驗，本次則為官方正式公布原生多模態升級。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "台灣十年拚 2 GW 算力建設，沙崙智慧創新算力中心動土",
+        "bullets": [
+          "總統賴清德出席台南沙崙「智慧創新算力中心」動土典禮，宣布推動台灣智慧國家行動方案。",
+          "政府規劃未來 10 年內建置總計 2 GW 的算力基礎設施，打造台灣自主 AI 算力生態系。",
+          "沙崙中心將結合南部半導體與綠能產業聚落，提供在地企業與科研機構高品質的算力支援。"
+        ],
+        "analysis": "政府將算力推升至國家戰略高度，不僅有助於保障在地 AI 新創與學術研發的基礎設施需求，亦能帶動國內伺服器與綠能散熱供應鏈的成長。",
+        "url": "https://technews.tw/2026/12/12/taiwan-2gw-computing-power-shalun-smart-center-breaks-ground/",
+        "related_history": [
+          {
+            "date": "2026-12-11",
+            "title": "台化、南亞攜手富邦斥資 300 億元！宜蘭龍德廠打造 80MW AI 運算中心",
+            "relation": "反映台灣公私部門同步加速在地算力中心建置，以因應大模型與產業 AI 應用的爆發性需求。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "TechCrunch AI",
+        "title": "黃仁勳再赴國會閉門聽證，出口管制與晶片流向爭議持續發酵",
+        "bullets": [
+          "輝達執行長黃仁勳再度出席美國國會聽證會，面臨眾議員針對合規性與過失責任的嚴厲質詢。",
+          "國會重點關注輝達高階 AI 晶片是否經由第三方管道違規流入受管制市場，以及公司內部審查機制的有效性。",
+          "部分議員質疑輝達在銷售追蹤上存在嚴重疏失，甚至提議應建立更嚴格的刑事責任審查機制。"
+        ],
+        "analysis": "美國國會對輝達的審查力道持續加碼，顯示地緣政治與出口合規已成為 AI 晶片龍頭無法迴避的營運風險，恐迫使業者大幅調整全球供應鏈控管機制。",
+        "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+        "related_history": [
+          {
+            "date": "2026-12-06",
+            "title": "輝達執行長黃仁勳於國會閉門聽證會中頻繁以「不記得」與「不知道」回應",
+            "relation": "黃仁勳繼先前閉門聽證會後再度面臨國會質問，顯示議員對其合規回應感到不滿並持續加大調查力道。"
+          },
+          {
+            "date": "2026-12-04",
+            "title": "輝達聽證會黃仁勳面臨跨黨派嚴厲質詢，晶片走私與合規問題成攻防焦點",
+            "relation": "延伸先前國會聽證會關於晶片走私與出貨合規的爭議，國會議員持續深化對輝達高層的質詢。"
+          }
+        ]
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "a16z 領投 Pangram 16.5 億元融資，爭霸 AI 生成內容偵測市場",
+        "bullets": [
+          "AI 偵測新創 Pangram（前身為 Checkfor.ai）完成由創投巨頭 a16z 領投的 5,000 萬美元（約新台幣 16.5 億元）融資。",
+          "過去曾拒絕該團隊的 a16z 轉變態度追投，主因係 Pangram 在辨識文字、程式碼及多模態生成內容的精準度上取得顯著突破。",
+          "Pangram 打算將新資金用於擴展企業級 AI 審查 API，並協助教育與出版機構建立反偽造機制。"
+        ],
+        "analysis": "隨著生成式 AI 內容充斥網路，企業與學術界對內容真實性驗證的需求遽增，促使頂級創投重金佈局 AI 偵測與偽造驗證市場。",
+        "url": "https://technews.tw/2026/12/12/a16z-leads-50-million-investment-in-pangram/",
+        "related_history": [
+          {
+            "date": "2026-12-07",
+            "title": "Pangram 執行長坦言 AI 偵測器並非萬無一失 呼籲界定技術局限性",
+            "relation": "繼 Pangram 執行長先前對外說明 AI 偵測技術的局限與挑戰後，公司仍靠著市場剛性需求成功獲得一線創投大額資金挹注。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "The Verge AI",
+        "title": "Google SynthID 整合 C2PA 標準，全面升級 AI 內容驗證機制",
+        "bullets": [
+          "Google 升級其 SynthID Detector 工具，正式支援讀取與驗證 C2PA（內容憑證）元資料。",
+          "原本 SynthID 主要辨識由 Google 自身模型生成的浮水印，整合 C2PA 後能跨平台標註更多第三方 AI 生成或修圖的媒體內容。",
+          "該舉措將提升消費者對數位媒體來源的透明度，並符合各國政策對深偽（Deepfake）防範的要求。"
+        ],
+        "analysis": "結合隱形浮水印與開放標準元資料，Google 正打造全方位的 AI 內容驗證護城河，加速建立產業誠信標準。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+        "related_history": []
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "AI 研發新藥遭遇考驗：二期臨床試驗成功率僅 19.5%",
+        "bullets": [
+          "最新臨床數據顯示，雖然 AI 能顯著縮短早期藥物發現與分子篩選時間，但 AI 設計藥物的二期臨床試驗成功率僅為 19.5%。",
+          "早期實驗的高過關率與中後期臨床的落差，凸顯出複雜人體生理機制對 AI 預測模型的重大挑戰。",
+          "資本市場對 AI 生醫新創的態度趨於理性，迫使業者將重心從單純標的預測轉向改進人體毒性與療效預測。"
+        ],
+        "analysis": "AI 解決了藥物研發前端的效率問題，但生醫領域的瓶頸仍在於複雜的臨床驗證；AI 藥企需深化生物學機理理解才能突破中後期高牆。",
+        "url": "https://technews.tw/2026/12/12/ais-drug-discovery-boom-faces-new-test-proving-its-medicines-work/",
+        "related_history": []
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "瑞典團隊運用 AI 從歷史文獻挖掘 33 種 MXene，數秒產出新一代儲能材料",
+        "bullets": [
+          "瑞典林雪平大學團隊開發 AI 模型，從龐大的歷史科學文獻與資料庫中，成功挖掘出 33 種曾被忽略的 MXene 二維材料。",
+          "研究團隊更透過 AI 導引再造出 11 種全新材料，並設計出僅需數秒即可完成的環保合成製程。",
+          "該突破預計將直接嘉惠儲能設備、電磁干擾遮蔽及磁性科技等硬體技術發展。"
+        ],
+        "analysis": "AI 從過往學術庫中「淘金」並加速化學合成反應，證實了 AI 代理在材料科學與永續科技研發上的巨大潛力。",
+        "url": "https://technews.tw/2026/12/12/ai-uncovers-forgotten-2d-materials/",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "丹麥開發單張相片預測死亡風險 AI，急診預估精準度提升 34%",
+        "bullets": [
+          "丹麥研究團隊於《Nature》子刊發表最新醫療 AI 模型，僅憑病患入院時的一張手機照片即可精準量化死亡與重症風險。",
+          "該模型透過分析患者的面部表情、皮膚氣色與微血管特徵，評估精準度比傳統急診檢傷分類系統高出 34%。",
+          "該技術能協助醫療資源匱乏的急診室迅速識別潛在危重病人，進行即時優先分流。"
+        ],
+        "analysis": "將臨床醫師的「直覺」轉化為數據化視覺 AI 模型，為邊緣醫療裝置與急診輔助診斷開闢了低成本且高效的新路徑。",
+        "url": "https://technews.tw/2026/12/12/medical-ai-predicts-mortality-risk/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "The Verge AI",
+        "title": "美國參議員 Elizabeth Warren 鎖定 AI 產業，擬追究高管民刑事責任",
+        "bullets": [
+          "美國參議員 Elizabeth Warren 宣布將利用其擔任參議院銀行委員會主席的職權，對 AI 產業進行強力監管。",
+          "Warren 強調，若 AI 模型造成重大社會或金融傷害，相關科技公司與高層主管將無法逃避民事與刑事問責。",
+          "該發言標誌著美國立法機構對 AI 巨頭的態度正轉向實質問責與強硬法律約束。"
+        ],
+        "analysis": "美國國會對 AI 產業的監管風向已從促進創新轉向嚴格問責，高管個人法律責任的提高將增添 AI 部署與投資的不確定性。",
+        "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+        "related_history": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "generated_at": "2026-12-11T21:33:50+08:00",
     "items": [
