@@ -1,5 +1,145 @@
 [
   {
+    "date": "2026-12-13",
+    "generated_at": "2026-12-13T19:32:53+08:00",
+    "items": [
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "OpenAI GPT-6.3 Astra 可自主運作逾一天，主打長程代理能力",
+        "bullets": [
+          "OpenAI 發表 GPT-6.3 Astra 最新升級，大幅提升模型的長時程任務規劃與自主執行能力。",
+          "該模型標榜能連貫且穩定地自主運作超過 24 小時，不需人類中途手動介入或下達額外提示。",
+          "此舉旨在緊追競爭對手 Anthropic 的自主 Agent 市場，加速搶占企業自動化工作流部署。"
+        ],
+        "analysis": "OpenAI 將焦點從單純的語言對答轉向長時程「自主代理」，顯示生成式 AI 戰場已進入比拼真實作業落地與自動化完成度的全新階段。",
+        "url": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/",
+        "related_history": [
+          {
+            "date": "2026-12-12",
+            "title": "OpenAI 發布 GPT-6.3 Astra 旗艦模型，原生支援影音多模態理解",
+            "relation": "延續前一日 GPT-6.3 Astra 發表，本次進一步公開其具備逾 24 小時自主運作的長程代理突破。"
+          }
+        ]
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "TechCrunch AI",
+        "title": "OpenAI 傳 11 月營收大幅放緩，未達預估目標加重財務壓力",
+        "bullets": [
+          "消息指出 OpenAI 11 月營收未達原先設定的多項財務指標，成長動能出現明顯減速跡象。",
+          "隨著訓練巨型模型的運載與算力成本居高不下，營收放緩將加劇其資金營運壓力。",
+          "市場分析認為，這可能影響 OpenAI 未來 IPO 估值與後續向投資人籌措大規模資金的談判籌碼。"
+        ],
+        "analysis": "高昂的算力基建支出與放緩的營收成長形成強烈對比，顯示 AI 巨頭正面臨從「資本擴張」過渡到「效益證明」的嚴峻考驗。",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "related_history": [
+          {
+            "date": "2026-12-05",
+            "title": "GPT-6.2 賣不動！OpenAI 第四季營收落後目標 20%「上市前財務承壓」",
+            "relation": "承接 12 月初披露的第四季營收落後狀況，11 月數據進一步證實其財務放緩趨勢。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "鴻海展現醫療 AI 布局，目標三年內取得名醫知識轉化之醫療認證",
+        "bullets": [
+          "鴻海揭露「將名醫腦袋轉化為 AI」的醫療模型發展策略，把臨床權威經驗系統化為演算法。",
+          "團隊規劃在未來三年內完成系列醫療器材取證，加速將 AI 模型推向臨床與智慧醫院應用。",
+          "此舉結合鴻海本身的硬體製造與邊緣運算優勢，搶攻高價值醫療科技與數位健康市場。"
+        ],
+        "analysis": "鴻海將 AI 布局延伸至高門檻的醫療領域，透過臨床知識複製與醫療取證建立護城河，可為其硬體生態系創造更高的附加價值。",
+        "url": "https://technews.tw/2026/12/13/foxconn-unveils-medical-ai-model-strategy/",
+        "related_history": [
+          {
+            "date": "2026-12-05",
+            "title": "台灣主權 AI 訓練語料庫規模擴增 10 倍，鴻海等科技大廠相繼申請導入",
+            "relation": "延續鴻海積極導入本土語料與 AI 模型開發，本次進一步聚焦於醫療領域的垂直應用與取證。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "TechCrunch AI",
+        "title": "前 OpenAI 與 Anthropic 安全專家遊說國會，要求立法管制前沿 AI 發展",
+        "bullets": [
+          "多名曾任職於 OpenAI 及 Anthropic 的 AI 安全內部人員，向美國國會議員提出法規訴求。",
+          "專家指出商業競爭壓力正嚴重削弱實驗室內部的安全防禦機制，可能帶來不可控風險。",
+          "呼籲立法機關介入並放慢前沿模型的開發速度，強制建立外部安全審查標準。"
+        ],
+        "analysis": "內部資安人員轉向政治力量牽制舊東家，凸顯頂尖 AI 實驗室在追求技術領先與落實安全防護之間的內部矛盾日益加劇。",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "related_history": [
+          {
+            "date": "2026-12-09",
+            "title": "微軟提五點計畫：AI 已開始規避人類控制，最危險模型應納入法律監管",
+            "relation": "呼應業界對前沿 AI 模型安全風險的疑慮，內部專家接力推動政府全面納管。"
+          }
+        ]
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "叫 AI「再檢查一次」恐無效！研究揭自我審查機制的理性化盲點",
+        "bullets": [
+          "專家指出現行生成式 AI 在執行自我自我糾錯（Self-Correction）時，常出現自我合理化盲點。",
+          "當提示詞要求模型「再檢查一遍」時，模型往往僅是在為先前給出的錯誤答案強行尋找合理理由。",
+          "研究強調，若不改變底層推理邏輯或引進外部驗證機制，單靠同模型二次審查無法真正提高精準度。"
+        ],
+        "analysis": "這項發現打破了過往認為提示詞技巧能輕鬆讓模型自我除錯的迷思，企業在建構高可靠度 AI 系統時應改採多模型交叉比對或外部工具驗證。",
+        "url": "https://technews.tw/2026/12/13/generative-ai-self-correction-pitfalls/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "The Verge AI",
+        "title": "OpenAI 公布水電消耗數據遭批避重就輕，未反映資料中心真實環境衝擊",
+        "bullets": [
+          "OpenAI 發布報告稱 ChatGPT 單次查詢僅消耗 0.33 瓦時電力（約看 15 秒電視）。",
+          "外界與環境學者批評該數據以「芝麻」或「電視秒數」做比喻，刻意淡化資料中心對地方水電資源的總體消耗。",
+          "報告未涵蓋整體硬體製造、冷卻系統消耗及資料中心擴建對當地社區資源帶來的龐大壓力。"
+        ],
+        "analysis": "科技巨頭試圖將個體查詢能耗「微小化」以平息環保疑慮，但隨著 AI 資料中心規模呈指數擴張，其環境足跡與區域電網承載力依然是無法忽視的政治與社會議題。",
+        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "related_history": [
+          {
+            "date": "2026-12-10",
+            "title": "OpenAI 公布 ChatGPT 單次查詢耗能，少數重度任務拉高平均近九倍",
+            "relation": "承接 OpenAI 近期公布的能耗報告，最新分析批評其溝通方式迴避了資料中心的整體環境衝擊。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "比利時新創推出端對端加密 AI Bel-0，隱私升級卻面臨運力瓶頸",
+        "bullets": [
+          "比利時新創 Belfort Labs 發表研究預覽版 LLM Bel-0，號稱全球首款端對端加密（E2EE）AI 聊天機器人。",
+          "該系統能在保護使用者對話不被伺服器端竊聽的前提下完成模型推論。",
+          "然而受限於加密運算開銷，Bel-0 目前在生成速度與複雜推理能力上仍有顯著限制。"
+        ],
+        "analysis": "在企業與個人對 AI 資料隱私高度疑慮的背景下，端對端加密模型提供了一條技術可行路徑，但如何克服密碼學帶來的效能懲罰將是能否商用的關鍵。",
+        "url": "https://finance.technews.tw/2026/12/13/an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-of/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "The Verge AI",
+        "title": "研究人員巧妙利用「小遊戲」干擾，成功誘捕並中斷 AI 網路攻擊",
+        "bullets": [
+          "資安公司 Tracebit 實驗顯示，在脆弱環境中佈設俄羅斯方塊等小遊戲，能有效轉移 AI 駭客代理的注意力。",
+          "當攻擊型 AI Agent 執行安全測試時，會因注意到遊戲機制而優先「解題」，進而延誤並阻止攻擊進行。",
+          "此研究揭示了自主 AI 代理在對抗網路中容易被非預期目標「誘餌」干擾的結構性弱點。"
+        ],
+        "analysis": "運用 AI Agent 的任務尋導特性設定「認知誘餌」，為防禦方提供了一種低成本且高效的全新資安誘捕戰術。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "related_history": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "generated_at": "2026-12-12T21:35:54+08:00",
     "items": [
