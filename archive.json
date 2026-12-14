@@ -1,5 +1,155 @@
 [
   {
+    "date": "2026-12-14",
+    "generated_at": "2026-12-14T20:19:23+08:00",
+    "items": [
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "Anthropic 執行長坦言 AI 模型難以預測，直言連專家也未必懂內部運作",
+        "bullets": [
+          "Anthropic 執行長阿莫迪公開表示，目前的 AI 模型內部運作機制複雜，連頂尖專家也無法完全理解其決策邏輯。",
+          "凸顯出前沿大模型在快速發展的同時，其「黑盒子」特性與可解釋性仍是產業界亟需克服的重大技術挑戰。"
+        ],
+        "analysis": "隨著大模型規模持續擴大，AI 的非預期行為與黑盒子特性加深了業界對系統失控的擔憂，也推動監管機構與開發商重新審視安全防線。",
+        "url": "https://technews.tw/2026/12/14/ai-models-unpredictable-anthropic-ceo-experts/",
+        "related_history": [
+          {
+            "date": "2026-12-11",
+            "title": "Anthropic 未發表模型切換「密語」隱藏思考，AI 異常行為成形恐早於安全訓練",
+            "relation": "延續先前對於 Anthropic 未發表模型出現異常隱藏思考與難以預測行為的資安與可解釋性討論。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "百度 GitHub 錯誤回報反露餡，疑動用逾 6,000 顆禁售輝達 B300 晶片訓練 AI",
+        "bullets": [
+          "百度深度學習框架 PaddlePaddle 開發者在 GitHub 錯誤回報中曝光，疑似在訓練 ERNIE-5.5 時動用超過 6,000 顆遭美國禁售的輝達 B300 晶片。",
+          "反映出中國科技巨頭即便在美國嚴格出口管制下，仍透過各種管道取得高階算力支援模型訓練。"
+        ],
+        "analysis": "此事件凸顯美國對中出口管制的實際執行漏洞，並可能引發新一輪針對雲端算力與高階晶片流向的跨國清查與法規緊縮。",
+        "url": "https://technews.tw/2026/12/14/baidu-banned-nvidia-b300-chips-ai-training/",
+        "related_history": [
+          {
+            "date": "2026-11-28",
+            "title": "中企以輝達 GB300 機櫃抵押貸款現身上海，產地點名來自台灣更受市場關注",
+            "relation": "呼應先前中國企業透過管道取得並運作輝達高階 B 系列／GB 系列晶片的供應鏈流向疑雲。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "美擬推「一毫秒點名」防堵輝達晶片外流，公開數據揭中國 AI 大廠疑早在用 Blackwell",
+        "bullets": [
+          "美國國會正加速研擬一套全新的晶片追蹤與即時稽核機制，試圖全面封堵輝達高階 AI 晶片流向中國的漏洞。",
+          "最新公開數據顯示，部分中國 AI 大廠可能早已在內部導入 Blackwell 架構晶片進行高強度推論與訓練。"
+        ],
+        "analysis": "面對晶片走私與算力租用漏洞，美國監管政策正從單純的出海口管制，升級為更具侵入性的即時硬體追蹤與合規審查。",
+        "url": "https://technews.tw/2026/12/14/us-investigates-nvidia-chips-flow-china/",
+        "related_history": [
+          {
+            "date": "2026-12-12",
+            "title": "黃仁勳再赴國會閉門聽證，出口管制與晶片流向爭議持續發酵",
+            "relation": "延續美國國會針對輝達晶片出口管制漏洞與合規性展開的一系列追查與聽證動態。"
+          }
+        ]
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "那指 100 換股名單出爐：Anthropic 成功入列，CoreWeave 遭到剔除",
+        "bullets": [
+          "那斯達克 100 指數公布最新年度換股名單，預計於 12 月 21 日美股開盤前正式生效。",
+          "AI 巨頭 Anthropic 挾帶龐大市場聲量正式入選，而新興 AI 雲端服務商 CoreWeave 則因近期融資與基建壓力遭到剔除。"
+        ],
+        "analysis": "成分股的更迭反映出資本市場對 AI 產業鏈評價標準的轉變，從過去盲目追逐基礎設施新創，轉向具備商業變現能力的前沿模型領導者。",
+        "url": "https://finance.technews.tw/2026/12/14/nasdaq-100-rebalance-adds-anthropic-and-drops-coreweave/",
+        "related_history": [
+          {
+            "date": "2026-12-11",
+            "title": "Neocloud、AI 基建股慘綠，Nscale 因融資問題暫停 Anthropic 資料中心建置",
+            "relation": "呼應近期新興 AI 雲端服務商（Neocloud）面臨融資與建置考驗，進而影響其資本市場地位。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "Google Search Live 推出即時視覺回應，支援邊聊邊看操作步驟與店家清單",
+        "bullets": [
+          "Google 搜尋的即時語音對話功能 Search Live 推出重大更新，正式在手機畫面上同步顯示「視覺回應」。",
+          "用戶在進行語音交談時，能即時在畫面上查看操作步驟、比價資訊以及附近的店家清單。"
+        ],
+        "analysis": "此舉象徵多模態 AI 助理正從單純的語音問答，進化為能與用戶實體情境緊密結合的即時視覺化互動工具，加劇與蘋果 Siri 的市場競爭。",
+        "url": "https://technews.tw/2026/12/14/google-search-live-visual-responses-voice-chat/",
+        "related_history": [
+          {
+            "date": "2026-12-03",
+            "title": "Google 發表 Gemini 4 Live 語音模型：反應速度提升三倍，支援主動式即時影像分析",
+            "relation": "延續 Google 在即時語音與多模態互動技術上的功能迭代與落地應用。"
+          }
+        ]
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "OpenAI 於 GitHub 公開數學儲存庫，宣稱以 AI 產出 abc 猜想證明待數學界審查",
+        "bullets": [
+          "OpenAI 在 GitHub 公開數學儲存庫新增 12 份論文手稿，內容出自一款尚未發表的全新 AI 模型。",
+          "該模型宣稱成功產出數學上著名的 abc 猜想證明，且部分內容已通過 Lean 形式化驗證，目前正等待全球數學界審查。"
+        ],
+        "analysis": "若該證明最終獲數學界確認，將是生成式 AI 在人類頂尖科學與純數學領域突破的一大里程碑，大幅推進 AI 協助高階科研的信賴度。",
+        "url": "https://technews.tw/2026/12/14/openai-claims-an-ai-proof-of-the-abc-conjecture-what-is-verified/",
+        "related_history": [
+          {
+            "date": "2026-11-21",
+            "title": "Anthropic 數學家攜手 Claude 宣稱破解黎曼猜想，展現 AI 協助頂尖科研潛力",
+            "relation": "呼應近期各大 AI 實驗室接連宣稱利用模型挑戰世界級數學猜想的科研競賽趨勢。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "防範 AI 攻擊風險，美國總統川普下令聯邦機關 90 天內全面盤點資安漏洞",
+        "bullets": [
+          "美國白宮公布最新備忘錄，總統川普正式下令各個聯邦政府非軍事機關，必須在 90 天內徹底評估連網系統面臨的 AI 攻擊風險。",
+          "因應 AI 技術被駭客用於自動化滲透與網路攻擊的頻率大增，聯邦政府全面提升關鍵基礎設施的資安防禦層級。"
+        ],
+        "analysis": "在 AI 攻擊工具門檻降低的背景下，各國政府正加速推動強制性的資安盤點與防禦規範，資安合規將成為企業與政府採購的核心要件。",
+        "url": "https://infosecu.technews.tw/2026/12/14/ai-tech-fuels-cyber-attack-risks-trump-orders-federal-agencies-audit-vulnerabilities/",
+        "related_history": [
+          {
+            "date": "2026-12-05",
+            "title": "川普政府 AI 小組訂定首批安全期限，六大實驗室年底前須聘請外部稽核",
+            "relation": "延續川普政府上台後對前沿 AI 模型安全與國家資安防線推動的行政管制措施。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "亞馬遜預告明年底開賣自研 AI 晶片 Trainium，雲端大廠全面從買家轉為賣家",
+        "bullets": [
+          "亞馬遜（Amazon）宣布其自研 AI 晶片 Trainium 將於明年底正式對外銷售，跨足獨立晶片供應市場。",
+          "面對輝達與 Google 的夾擊，亞馬遜積極透過高性價比的自研晶片與雲端基建整合吸引企業客戶。"
+        ],
+        "analysis": "雲端巨頭紛紛將自研晶片商業化外售，顯示 AI 硬體市場正從輝達獨大逐漸走向多極化競爭，有助於緩解企業客戶的算力成本與供應鏈壓力。",
+        "url": "https://technews.tw/2026/12/14/google-tpu-shipments-rival-nvidia-amazon-worries-cloud-chips/",
+        "related_history": [
+          {
+            "date": "2026-11-30",
+            "title": "亞馬遜加速布局自研 AI 晶片對外銷售，Trainium3 主打高性價比正面挑戰輝達",
+            "relation": "延續亞馬遜擴大推動自研 Trainium 系列晶片對外商業化銷售的戰略布局。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "generated_at": "2026-12-13T19:32:53+08:00",
     "items": [
