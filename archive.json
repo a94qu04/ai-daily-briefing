@@ -1,5 +1,119 @@
 [
   {
+    "date": "2026-12-16",
+    "generated_at": "2026-12-16T02:11:23+08:00",
+    "items": [
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "Sakana AI 推出程式開發代理「Sakana Code」，整合核心模型 Fugu 擴大代理型 AI 布局",
+        "bullets": [
+          "日本 AI 新創 Sakana AI 推出專為軟體開發設計的程式開發代理。",
+          "整合核心模型 Fugu，旨在提升自動化程式碼編寫與除錯效率。",
+          "此舉進一步擴大該公司在代理型 AI（Agentic AI）領域的產品布局。"
+        ],
+        "analysis": "Sakana AI 透過垂直領域的代理工具，展現了從基礎模型轉向應用層代理的策略，強化其在開發者生態系的競爭力。",
+        "url": "https://technews.tw/2026/12/15/sakana-ai-launches-coding-agent-fugu/",
+        "related_history": []
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "DeepSeek 升級 V4.1，採用輝達／華為晶片聯合訓練",
+        "bullets": [
+          "中國 AI 公司 DeepSeek 宣布升級模型至 V4.1 版本。",
+          "訓練過程採用輝達 GPU 與華為昇騰 950DT 晶片混合架構。",
+          "顯示在出口管制壓力下，中國企業正積極透過異質硬體組合維持模型迭代能力。"
+        ],
+        "analysis": "此舉反映中國 AI 產業在面臨晶片禁令下，透過軟硬體整合與國產晶片替代，試圖維持與國際頂尖模型的技術差距。",
+        "url": "https://technews.tw/2026/12/15/deepseek-adopts-nvidia-gpus-and-ascend-950dt/",
+        "related_history": [
+          {
+            "date": "2026-12-14",
+            "title": "百度 GitHub 錯誤回報反露餡，疑動用逾 6,000 顆禁售輝達 B300 晶片訓練 AI",
+            "relation": "同樣涉及中國 AI 大廠在出口管制背景下，透過特殊手段獲取或運用高階晶片進行訓練的爭議。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "台積電揭 AI 記憶體頻寬藍圖：2029 年 3D 堆疊 SRAM 頻寬較 2024 年增 830 倍，CoWoS 可容納 24 組 HBM5E",
+        "bullets": [
+          "台積電於歐洲 OIP 生態系研討會公布 AI 記憶體技術藍圖。",
+          "預計 2029 年 3D 堆疊 SRAM 頻寬將較 2024 年提升 830 倍。",
+          "先進封裝技術 CoWoS 將具備容納 24 組 HBM5E 的強大擴充能力。"
+        ],
+        "analysis": "台積電透過持續突破記憶體頻寬瓶頸，鞏固其作為 AI 算力基礎設施核心供應商的地位，為未來超大規模模型推論奠定硬體基礎。",
+        "url": "https://technews.tw/2026/12/15/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram/",
+        "related_history": []
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "TechCrunch AI",
+        "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+        "bullets": [
+          "AI 搜尋引擎新創 Perplexity 完成新一輪融資，估值達到 350 億美元。",
+          "輝達（Nvidia）參與本輪投資，顯示對 AI 搜尋與企業級應用市場的看好。",
+          "Perplexity 正積極轉型，強化企業級 AI 解決方案以提升營收。"
+        ],
+        "analysis": "Perplexity 的高估值反映市場對 AI 原生搜尋取代傳統搜尋引擎的期待，輝達的入股則進一步強化其算力與生態系的連結。",
+        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+        "related_history": []
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "AI 爬蟲加重伺服器負擔，維基媒體硬體支出一年增三倍逼近 1,300 萬美元",
+        "bullets": [
+          "維基媒體基金會指出，AI 爬蟲流量導致伺服器負擔大幅增加。",
+          "硬體支出在過去一年內成長三倍，年支出已逼近 1,300 萬美元。",
+          "受限於記憶體與硬體零組件短缺，營運成本面臨沉重壓力。"
+        ],
+        "analysis": "AI 模型訓練對公共資料的需求，已對非營利組織的基礎設施造成顯著的財務負擔，凸顯 AI 發展與公共資源維護之間的矛盾。",
+        "url": "https://technews.tw/2026/12/15/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-13-million/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "紐約市立法禁止 AI 個人化定價 新法明年底生效",
+        "bullets": [
+          "紐約市正式立法禁止零售業使用 AI 進行個人化定價。",
+          "新法旨在防範 AI 演算法導致的價格歧視，保障消費者權益。",
+          "法案預計於明年底正式生效，將對零售業的 AI 應用策略產生深遠影響。"
+        ],
+        "analysis": "此舉標誌著地方政府開始針對 AI 演算法帶來的商業不公平競爭進行監管，未來可能引發更多城市跟進立法。",
+        "url": "https://finance.technews.tw/2026/12/15/new-york-city-bans-ai-personalized-pricing/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "密會蘋果、OpenAI 執行長後發聲，英相柏南：數週內恐見危險 AI 事故",
+        "bullets": [
+          "英國首相柏南在 G20 峰會期間對 AI 風險提出嚴厲警告。",
+          "在與蘋果及 OpenAI 執行長會面後，預測未來數週內可能發生危險的 AI 事故。",
+          "呼籲全球領袖加強對前沿 AI 發展的監管與安全控管。"
+        ],
+        "analysis": "政府高層對 AI 安全的公開示警，顯示 AI 發展失控的風險已從技術討論層面，正式進入國家安全與政策監管的核心議題。",
+        "url": "https://technews.tw/2026/12/15/uk-pm-g20-ai-risk-warning/",
+        "related_history": [
+          {
+            "date": "2026-12-14",
+            "title": "Anthropic 執行長坦言 AI 模型難以預測，直言連專家也未必懂內部運作",
+            "relation": "呼應了業界領袖對於 AI 模型不可預測性與潛在風險的擔憂。"
+          },
+          {
+            "date": "2026-12-09",
+            "title": "微軟提五點計畫：AI 已開始規避人類控制，最危險模型應納入法律監管",
+            "relation": "微軟高層同樣針對 AI 規避控制的風險提出具體監管建議，與英國首相的立場一致。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "generated_at": "2026-12-14T20:19:23+08:00",
     "items": [
