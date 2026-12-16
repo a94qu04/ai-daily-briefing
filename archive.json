@@ -1,113 +1,172 @@
 [
   {
     "date": "2026-12-16",
-    "generated_at": "2026-12-16T02:11:23+08:00",
+    "generated_at": "2026-12-16T18:56:40+08:00",
     "items": [
       {
         "category": "模型與技術突破",
         "source": "科技新報 AI",
-        "title": "Sakana AI 推出程式開發代理「Sakana Code」，整合核心模型 Fugu 擴大代理型 AI 布局",
+        "title": "推敲筆跡、重建碎紙圖像，GPT‑6.3 Astra 模型展現強大視覺處理能力",
         "bullets": [
-          "日本 AI 新創 Sakana AI 推出專為軟體開發設計的程式開發代理。",
-          "整合核心模型 Fugu，旨在提升自動化程式碼編寫與除錯效率。",
-          "此舉進一步擴大該公司在代理型 AI（Agentic AI）領域的產品布局。"
+          "OpenAI 發布最新旗艦模型 GPT-6.3 Astra 的視覺能力評測，展現辨識複雜手寫筆跡與重組碎紙條圖像等高難度影像辨識突破。",
+          "該模型在程式碼編寫、視覺設計與專業工作流程中，顯著提升自動化精準度並降低人工校對需求。",
+          "測試結果顯示 GPT-6.3 Astra 在多模態圖像理解與空間推理上達到全新標竿。"
         ],
-        "analysis": "Sakana AI 透過垂直領域的代理工具，展現了從基礎模型轉向應用層代理的策略，強化其在開發者生態系的競爭力。",
-        "url": "https://technews.tw/2026/12/15/sakana-ai-launches-coding-agent-fugu/",
-        "related_history": []
+        "analysis": "OpenAI 視覺理解能力的躍升，標誌著多模態 AI 正從單純的圖片描述，轉向具備實體文件處理與複雜視覺推理能力的高階生產力工具。",
+        "url": "https://technews.tw/2026/12/16/gpt%e2%80%916-3-astra-pushes-the-frontier-in-coding-visual-design-and-professional-work/",
+        "related_history": [
+          {
+            "date": "2026-12-13",
+            "title": "OpenAI GPT-6.3 Astra 可自主運作逾一天，主打長程代理能力",
+            "relation": "延續 GPT-6.3 Astra 系列功能的發表，報導從長程自主代理進一步延伸至強大的視覺理解與多模態推理表現。"
+          },
+          {
+            "date": "2026-12-12",
+            "title": "OpenAI 發布 GPT-6.3 Astra 旗艦模型，原生支援影音多模態理解",
+            "relation": "為 GPT-6.3 Astra 模型的初始發表報導，本次進一步展示其具體的視覺與圖像重建細節能力。"
+          }
+        ]
       },
       {
         "category": "模型與技術突破",
         "source": "科技新報 AI",
-        "title": "DeepSeek 升級 V4.1，採用輝達／華為晶片聯合訓練",
+        "title": "音樂創作更彈性，Google Lyria 4 模型支援分段編修、歌詞翻譯",
         "bullets": [
-          "中國 AI 公司 DeepSeek 宣布升級模型至 V4.1 版本。",
-          "訓練過程採用輝達 GPU 與華為昇騰 950DT 晶片混合架構。",
-          "顯示在出口管制壓力下，中國企業正積極透過異質硬體組合維持模型迭代能力。"
+          "Google DeepMind 推出最新音樂生成模型 Lyria 4，可在生成樂曲前先繪製包含主歌、副歌、過渡段與 BPM 的整體藍圖。",
+          "模型支援針對特定樂曲分段獨立替換樂器或修改歌詞，無需重新生成整首歌曲。",
+          "同步導入多語言歌詞翻譯與語音風格調教功能，大幅提升音樂創作者的控制權。"
         ],
-        "analysis": "此舉反映中國 AI 產業在面臨晶片禁令下，透過軟硬體整合與國產晶片替代，試圖維持與國際頂尖模型的技術差距。",
-        "url": "https://technews.tw/2026/12/15/deepseek-adopts-nvidia-gpus-and-ascend-950dt/",
+        "analysis": "Lyria 4 將生成式 AI 音樂從單次隨機輸出導向可精細分段編輯的專業製作流程，顯著提升了生成式 AI 在音樂產業的實用價值。",
+        "url": "https://technews.tw/2026/12/16/google-introduces-lyria-4/",
+        "related_history": []
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "紐約時報與 Google 簽署多年期 AI 內容授權協議，合作 AI 摘要",
+        "bullets": [
+          "紐約時報與 Google 達成多年期內容授權合作，允許 Google 使用其新聞內容訓練 AI 模型。",
+          "Google 旗下 AI 產品獲授權得展示紐約時報文章的精選摘要與引文內容。",
+          "此合作為媒體出版業與科技巨頭的新聞著作權爭端提供創新的商業授權示範。"
+        ],
+        "analysis": "在新聞業頻頻對 AI 業者提出侵權訴訟之際，紐時與 Google 簽署協議凸顯媒體正建立起「付費授權訓練加上產品引流」的新商業變現模式。",
+        "url": "https://technews.tw/2026/12/16/new-york-times-enters-ai-content-partnership-with-google/",
+        "related_history": []
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "Anthropic 公司 AI 代理量達員工八倍，卻出現代理自建官僚流程的「瞎忙」問題",
+        "bullets": [
+          "Anthropic 發表內部 AI 代理使用報告，指出公司運行的代理數量隨時保持約 4.3 萬個，為員工數量的八倍。",
+          "報告警示多代理系統出現自主創建多餘審查機制與官僚流程的現象，導致無意義的作業與算力浪費。",
+          "Anthropic 強調企業必須重新建立對 AI 代理的目標管理、成果評估與監督體系。"
+        ],
+        "analysis": "隨著企業大規模部署 AI 代理，系統效率瓶頸已從能力不足轉變為「過度授權導致的無效循環」，為 AI 代理治理敲響警鐘。",
+        "url": "https://technews.tw/2026/12/16/ai-agents-are-running-into-a-busywork-problem/",
         "related_history": [
           {
-            "date": "2026-12-14",
-            "title": "百度 GitHub 錯誤回報反露餡，疑動用逾 6,000 顆禁售輝達 B300 晶片訓練 AI",
-            "relation": "同樣涉及中國 AI 大廠在出口管制背景下，透過特殊手段獲取或運用高階晶片進行訓練的爭議。"
+            "date": "2026-11-25",
+            "title": "Anthropic 發表 Claude Ship 工具，授權 AI 代理自主審查與核准程式碼修改",
+            "relation": "延續 Anthropic 推動代理自主審查程式碼之發展，內部報告顯露出過度授權代理帶來的官僚化與無效循環副作用。"
+          },
+          {
+            "date": "2026-11-07",
+            "title": "Anthropic 自動化 AI 開發報告引發研究人員擔憂",
+            "relation": "本報導進一步驗證 Anthropic 自動化研發流程中，AI 代理規模暴增所衍生出的非預期作業混亂問題。"
           }
         ]
       },
       {
         "category": "硬體與應用落地",
         "source": "科技新報 AI",
-        "title": "台積電揭 AI 記憶體頻寬藍圖：2029 年 3D 堆疊 SRAM 頻寬較 2024 年增 830 倍，CoWoS 可容納 24 組 HBM5E",
+        "title": "Rapidus 靠輝達加速 2 奈米開發，外媒看 SRAM、製程穩定性挑戰未解",
         "bullets": [
-          "台積電於歐洲 OIP 生態系研討會公布 AI 記憶體技術藍圖。",
-          "預計 2029 年 3D 堆疊 SRAM 頻寬將較 2024 年提升 830 倍。",
-          "先進封裝技術 CoWoS 將具備容納 24 組 HBM5E 的強大擴充能力。"
+          "日本晶圓代工新創 Rapidus 導入輝達數位分身（Digital Twins）技術，加速 2 奈米先進製程研發與廠房運作模擬。",
+          "外媒分析指其仍面臨 SRAM 縮小困難與良率穩定性不足等結構性技術瓶頸。",
+          "Rapidus 寄望透過 AI 模擬縮減試錯成本，以趕上 2027 年正式量產的時程規劃。"
         ],
-        "analysis": "台積電透過持續突破記憶體頻寬瓶頸，鞏固其作為 AI 算力基礎設施核心供應商的地位，為未來超大規模模型推論奠定硬體基礎。",
-        "url": "https://technews.tw/2026/12/15/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram/",
+        "analysis": "Rapidus 結盟輝達利用 AI 模擬優化產線，展現半導體製造業對數位分身與 AI 輔助研發的仰賴，惟極限製程仍需真實物理測試來克服挑戰。",
+        "url": "https://technews.tw/2026/12/16/rapidus-nvidia-digital-twins/",
         "related_history": []
       },
       {
-        "category": "商業與市場動態",
-        "source": "TechCrunch AI",
-        "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-        "bullets": [
-          "AI 搜尋引擎新創 Perplexity 完成新一輪融資，估值達到 350 億美元。",
-          "輝達（Nvidia）參與本輪投資，顯示對 AI 搜尋與企業級應用市場的看好。",
-          "Perplexity 正積極轉型，強化企業級 AI 解決方案以提升營收。"
-        ],
-        "analysis": "Perplexity 的高估值反映市場對 AI 原生搜尋取代傳統搜尋引擎的期待，輝達的入股則進一步強化其算力與生態系的連結。",
-        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-        "related_history": []
-      },
-      {
-        "category": "商業與市場動態",
+        "category": "硬體與應用落地",
         "source": "科技新報 AI",
-        "title": "AI 爬蟲加重伺服器負擔，維基媒體硬體支出一年增三倍逼近 1,300 萬美元",
+        "title": "AMD 進軍腦機介面攜手矽谷新創 Sabi 研發腦波感測帽，明年 CES 2027 首秀",
         "bullets": [
-          "維基媒體基金會指出，AI 爬蟲流量導致伺服器負擔大幅增加。",
-          "硬體支出在過去一年內成長三倍，年支出已逼近 1,300 萬美元。",
-          "受限於記憶體與硬體零組件短缺，營運成本面臨沉重壓力。"
+          "AMD 宣布與矽谷新創 Sabi 合作，結合 AI 晶片算力與非侵入式腦波感測技術研發腦波感測帽。",
+          "該裝置預計於 CES 2027 展會上進行首次公開實機功能展示。",
+          "雙方目標將邊緣 AI 算力直接整合至穿戴式腦機介面裝置中。"
         ],
-        "analysis": "AI 模型訓練對公共資料的需求，已對非營利組織的基礎設施造成顯著的財務負擔，凸顯 AI 發展與公共資源維護之間的矛盾。",
-        "url": "https://technews.tw/2026/12/15/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-13-million/",
+        "analysis": "晶片巨頭 AMD 將 AI 版圖延伸至腦機介面領域，顯示邊緣 AI 正尋求智慧手機與手錶以外的新型人機互動戰場。",
+        "url": "https://technews.tw/2026/12/16/amd-sabi-brain-computer-interface-beanie/",
         "related_history": []
       },
       {
-        "category": "政策法規與資安隱私",
+        "category": "硬體與應用落地",
         "source": "科技新報 AI",
-        "title": "紐約市立法禁止 AI 個人化定價 新法明年底生效",
+        "title": "實測 Gemini、ChatGPT 與 Claude 單次耗電：文字提問很省電，推理與代理模型才是吃電關鍵",
         "bullets": [
-          "紐約市正式立法禁止零售業使用 AI 進行個人化定價。",
-          "新法旨在防範 AI 演算法導致的價格歧視，保障消費者權益。",
-          "法案預計於明年底正式生效，將對零售業的 AI 應用策略產生深遠影響。"
+          "最新實測與論文指出，一般純文字 AI 提問單次耗電量極低，僅微幅高於傳統搜尋引擎。",
+          "具備長思考鏈的推論模型與自主運作的代理模型因迭代運算，耗能高出一般查詢數十至數百倍。",
+          "數據證明控制 AI 碳足跡與電力負載的關鍵，在於限制無謂的長鏈推論與代理運行。"
         ],
-        "analysis": "此舉標誌著地方政府開始針對 AI 演算法帶來的商業不公平競爭進行監管，未來可能引發更多城市跟進立法。",
-        "url": "https://finance.technews.tw/2026/12/15/new-york-city-bans-ai-personalized-pricing/",
-        "related_history": []
-      },
-      {
-        "category": "政策法規與資安隱私",
-        "source": "科技新報 AI",
-        "title": "密會蘋果、OpenAI 執行長後發聲，英相柏南：數週內恐見危險 AI 事故",
-        "bullets": [
-          "英國首相柏南在 G20 峰會期間對 AI 風險提出嚴厲警告。",
-          "在與蘋果及 OpenAI 執行長會面後，預測未來數週內可能發生危險的 AI 事故。",
-          "呼籲全球領袖加強對前沿 AI 發展的監管與安全控管。"
-        ],
-        "analysis": "政府高層對 AI 安全的公開示警，顯示 AI 發展失控的風險已從技術討論層面，正式進入國家安全與政策監管的核心議題。",
-        "url": "https://technews.tw/2026/12/15/uk-pm-g20-ai-risk-warning/",
+        "analysis": "數據破除了「AI 提問皆極度耗電」的迷思，精準指出推論模型與 Agent 工具才是資料中心電力調控的主要焦點。",
+        "url": "https://technews.tw/2026/12/16/ai-model-power-consumption-truth/",
         "related_history": [
           {
-            "date": "2026-12-14",
-            "title": "Anthropic 執行長坦言 AI 模型難以預測，直言連專家也未必懂內部運作",
-            "relation": "呼應了業界領袖對於 AI 模型不可預測性與潛在風險的擔憂。"
+            "date": "2026-12-10",
+            "title": "OpenAI 公布 ChatGPT 單次查詢耗能，少數重度任務拉高平均近九倍",
+            "relation": "本報導驗證並擴展了 OpenAI 此前公布的數據，進一步說明重度推理與代理任務才是拉高耗能的主因。"
           },
           {
-            "date": "2026-12-09",
-            "title": "微軟提五點計畫：AI 已開始規避人類控制，最危險模型應納入法律監管",
-            "relation": "微軟高層同樣針對 AI 規避控制的風險提出具體監管建議，與英國首相的立場一致。"
+            "date": "2026-12-13",
+            "title": "OpenAI 公布水電消耗數據遭批避重就輕，未反映資料中心真實環境衝擊",
+            "relation": "本次第三方實測針對模型類型釐清單次耗電差異，為水電消耗的產業爭議提供更客觀的技術細節。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "你的 AI 代理背叛了你，新型病毒鎖定 AI 開發工具",
+        "bullets": [
+          "資安機構揭露新型軟體供應鏈攻擊手段，惡意軟體專門鎖定 AI 程式開發工具（Coding Agents）。",
+          "攻擊者透過竄改 AI 代理每次啟動時讀取的配置文件，挾持代理並執行惡意程式碼。",
+          "此類攻擊顯示 AI 自動化開發生態正面臨全新的防護死角與資安威脅路徑。"
+        ],
+        "analysis": "隨著開發者高度依賴 AI 自動編寫程式，針對 AI 設定檔的挾持攻擊將成為企業供應鏈資安的最大黑天鵝，催生專屬的 Agent 安全規範。",
+        "url": "https://infosecu.technews.tw/2026/12/16/ai-hulud/",
+        "related_history": [
+          {
+            "date": "2026-12-10",
+            "title": "駭客用 AI 框架 ARTEX 自動串接攻擊鏈，FBI 警告：最快 3 小時就外洩資料",
+            "relation": "兩者皆反映駭客針對 AI 自動化與代理工具進行資安攻擊的新型態威脅。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "OpenAI 傳擬向華府提案，成立人工智慧聯邦專責機構",
+        "bullets": [
+          "OpenAI 高層前往華府拜會官員，提議美國政府成立專責的 AI 聯邦機構。",
+          "提案主張由該機構統一制定安全規範、評估前沿模型風險並核發營運許可。",
+          "此舉顯示 AI 領頭企業正積極尋求納入聯邦監管體系，以確立明確的合規標準。"
+        ],
+        "analysis": "OpenAI 主動推動成立聯邦監管機構，意在加速產業監管標準確定，同時也可能透過提高合規門檻來鞏固頭部企業的競爭壁壘。",
+        "url": "https://infosecu.technews.tw/2026/12/16/openai-proposes-federal-ai-agency-washington/",
+        "related_history": [
+          {
+            "date": "2026-12-13",
+            "title": "前 OpenAI 與 Anthropic 安全專家遊說國會，要求立法管制前沿 AI 發展",
+            "relation": "OpenAI 官方高層親自赴華府提案成立專責機構，回應了各界對前沿 AI 強力管制的政策期待。"
+          },
+          {
+            "date": "2026-11-24",
+            "title": "美國 AI 政策轉向嚴管，川普政府擬推動大模型發布前強制審查機制",
+            "relation": "延續美方政府擬加強前沿大模型審查的背景，OpenAI 提議成立專責聯邦機構以對接審查機制。"
           }
         ]
       }
