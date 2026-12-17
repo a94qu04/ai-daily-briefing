@@ -1,5 +1,163 @@
 [
   {
+    "date": "2026-12-17",
+    "generated_at": "2026-12-17T12:33:55+08:00",
+    "items": [
+      {
+        "category": "模型與技術突破",
+        "source": "TechCrunch AI",
+        "title": "Google 發表首款資安專用前沿模型 Gemini Titanium，協助預防與挖掘零日漏洞",
+        "bullets": [
+          "Google 發表旗下首款專為網路資安領域設計的前沿大模型 Gemini Titanium，提供關鍵基礎設施與政府夥伴採用。",
+          "該模型具備強大的資安分析與防禦能力，實測已被研究人員用於成功挖掘複雜系統中的零日漏洞（Zero-day vulnerabilities）。",
+          "這是 Google 繼發表 Gemini Live 及音訊模型後，進一步針對垂直防禦情境推出的專用大型模型。"
+        ],
+        "analysis": "Gemini Titanium 標誌著科技巨頭將大模型從通用對話轉向高風險專業領域，特別是國安與關鍵基礎設施的防禦戰場，未來將加速自動化資安攻防技術的普及。",
+        "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+        "related_history": []
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "Meta 推出 Muse Video 2 影音模型，支援最長 30 秒有聲影片生成並擴大裝置佈局",
+        "bullets": [
+          "Meta 正式升級 Muse 旗下的圖像與影片生成模型，發表 Muse Image 2 與 Muse Video 2，支援產出最長 30 秒且帶有同步音效的影片。",
+          "使用者可透過 Meta 旗下各類社群 App 直接調用生成功能，並能跨裝置延續對話上下文。",
+          "同時 Muse 助理也正式登陸美國市場的 Meta AI 智慧眼鏡，支援使用者自訂喚醒詞與免手持購物提醒等功能。"
+        ],
+        "analysis": "Meta 將多模態影音生成與 AI 代理快速整合至硬體（智慧眼鏡）與社群生態系中，企圖在消費端打造全方位的入口護城河，拉開與單純模型供應商的差距。",
+        "url": "https://technews.tw/2026/12/17/meta-introduces-muse-image-2-and-muse-video-2/",
+        "related_history": [
+          {
+            "date": "2026-11-10",
+            "title": "Meta AI 代理 Muse 登陸 Apple Watch 與 Android Wear OS",
+            "relation": "延續 Meta 積極將 Muse 代理與多模態模型推廣至各式穿戴裝置與智慧眼鏡的生態系部署策略。"
+          }
+        ]
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "神經科技新創 Sabi 發表 BrainLLM，主打透過腦電波訊號解碼人類真實意圖",
+        "bullets": [
+          "美國神經科技新創 Sabi 釋出 AI 模型 BrainLLM 研究預覽版，宣稱可直接解碼從頭皮測得的非侵入式腦電波（EEG）訊號。",
+          "該模型試圖透過腦波分析推斷使用者的真實意圖與潛在想法，將腦機介面（BCI）從簡單命令控制提升至語意理解層次。",
+          "這套技術展現了將大語言模型架構應用於生醫訊號與人類神經數據的全新突破。"
+        ],
+        "analysis": "BrainLLM 展現了非侵入式腦機介面與生成式 AI 結合的潛力，若技術持續成熟，將在醫療復健、次世代人機介面與意圖預測領域帶來劃時代的變革。",
+        "url": "https://technews.tw/2026/12/17/sabi-launches-brainllm-an-ai-model-that-decodes-eeg/",
+        "related_history": [
+          {
+            "date": "2026-12-16",
+            "title": "AMD 進軍腦機介面攜手矽谷新創 Sabi 研發腦波感測帽，明年 CES 2027 首秀",
+            "relation": "Sabi 本次發表的 BrainLLM 演算法模型，即為其與硬體巨頭合作研發腦機介面應用的關鍵軟體技術突破。"
+          }
+        ]
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "Anthropic 傳洽談 170 億美元融資採購輝達 GPU，輝達擬提供擔保再引循環融資疑慮",
+        "bullets": [
+          "AI 前沿實驗室 Anthropic 傳出正與金融機構洽談高達 170 億美元的融資計畫，主要用於採購輝達（Nvidia）最新 AI 晶片。",
+          "消息指出輝達可能為該筆融資提供信用擔保，以確保客戶順利取得算力與硬體部署。",
+          "此舉再度引發華爾街與監管機構對於 AI 產業「循環融資（Circular Financing）」及高槓桿硬體綁定模式的擔憂。"
+        ],
+        "analysis": "前沿模型業者極度渴求算力，而晶片巨頭透過信用擔保推動採購，雖然短時間內維持了算力訂單的爆發，但也加深了金融體系對 AI 泡沫與信用違約風險的警覺。",
+        "url": "https://finance.technews.tw/2026/12/17/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips/",
+        "related_history": [
+          {
+            "date": "2026-11-19",
+            "title": "Anthropic IPO 引發對「循環融資」隱憂討論，考驗科技巨頭算力投資模式",
+            "relation": "再次凸顯市場與投資人對 Anthropic 龐大算力支出及巨頭間循環融資問題的持續關注與疑慮。"
+          },
+          {
+            "date": "2026-11-18",
+            "title": "輝達代理執行長 Clarifies 新興雲端營運商融資擔保政策，設定嚴格撥款條件",
+            "relation": "反映輝達在推動客戶融資與提供擔保時，正面臨越來越嚴格的財務監管與風險控管考驗。"
+          }
+        ]
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "三星示警 AI 推論時代結構性危機，預告 2030 年全球記憶體產能仍將供不應求",
+        "bullets": [
+          "三星電子記憶體團隊高層警告，隨著 AI 應用從模型訓練邁向大規模推論，全球記憶體產業迎來結構性轉折。",
+          "即使全球各廠積極擴產，預估到 2030 年高頻寬記憶體（HBM）與高容量伺服器 DRAM 仍將維持供不應求狀態。",
+          "記憶體瓶頸已從單純的價格波動轉變為制約全球 AI 算力落地與推論成本的核心要素。"
+        ],
+        "analysis": "AI 推論任務對記憶體頻寬與容量的需求呈幾何級數成長，記憶體將長期維持賣方市場，供應鏈上游的產能爭奪與資本支出將成為未來幾年半導體業的關鍵觀察指標。",
+        "url": "https://finance.technews.tw/2026/12/17/global-memory-supply-will-still-be-insufficient-in-2030/",
+        "related_history": [
+          {
+            "date": "2026-11-27",
+            "title": "記憶體價格暴漲 500%，中小電子廠翻遍 eBay、聯繫數百家掮客找貨",
+            "relation": "印證記憶體市場供需嚴重失衡，並進一步演變為三星所警告的長期結構性缺貨危機。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "SpaceX 傳攜手博通研發自研 AI 晶片並交由台積電代工，馬斯克隨後發文否認",
+        "bullets": [
+          "《路透社》引述消息指出，馬斯克旗下的 SpaceX 正與博通（Broadcom）合作開發客製化 AI 晶片（ASIC），並計劃委託台積電代工。",
+          "報導指出該晶片預計用於支援 SpaceX 的龐大算力需求及太空資料中心佈局。",
+          "然而馬斯克隨後在社交平台公開否認相關傳聞，表示公司並無此自研晶片計畫。"
+        ],
+        "analysis": "儘管馬斯克澄清否認，但大型科技與航太巨頭轉向與博通、台積電合作自研 ASIC 以降低對輝達依賴的趨勢極為明確，未來雲端與特殊情境算力客製化競爭將更加激烈。",
+        "url": "https://technews.tw/2026/12/17/spacex-broadcom-custom-ai-chips-musk-denies/",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "The Verge AI",
+        "title": "回應創作者強烈反彈，Adobe 於 Photoshop 與 Lightroom 新增關閉生成式 AI 功能開關",
+        "bullets": [
+          "面對專業攝影師與創意工作者對生成式 AI 濫用及真實性疑慮的強烈反彈，Adobe 決定進行政策讓步。",
+          "Adobe 宣布推出全新設定選項，允許使用者在 Photoshop 與 Lightroom 中一鍵完全關閉所有生成式 AI 功能（如 Generative Fill）。",
+          "這代表軟體巨頭在將 AI 塞入核心產品的同時，開始重視傳統專業使用者對於創作自主權與控管的需求。"
+        ],
+        "analysis": "這顯示出生成式 AI 並非在所有專業領域都受到無條件歡迎；提供「完全關閉 AI」的選單，顯示軟體廠商必須在擁抱 AI 創新與尊重專業工作者傳統工作流程之間取得平衡。",
+        "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "The Verge AI",
+        "title": "美國四州聯手起訴 OpenAI 與 Meta 等美中 AI 巨頭，要求暫停高風險前沿模型開發",
+        "bullets": [
+          "美國四個州的檢察長聯手向法院提起訴訟，控告包括 OpenAI、Anthropic、Google、Meta 及阿里巴巴等美中 AI 巨頭。",
+          "訴狀援引長期存在的過失責任與公眾妨害法，主張這些公司開發的極高風險（Ultrahazardous）前沿 AI 模型已對公眾安全構成威脅。",
+          "州檢察長們強調無須等待國會通過新法，現行法律即有權要求法院下令阻止潛在危險模型的進一步開發與部署。"
+        ],
+        "analysis": "地方政府開始透過既有的侵權法與公共安全法規干預前沿 AI 的開發進程，這意味著 AI 安全戰場已轉移至司法訴訟，科技巨頭將面臨更高的合規與法律防衛成本。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+        "related_history": [
+          {
+            "date": "2026-11-23",
+            "title": "自主 AI 代理恐涉資安風險 加州政府正式起訴 OpenAI",
+            "relation": "顯示美各州政府透過法律訴訟介入 AI 安全與風險管制的力道正顯著升級與擴大。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "Google 與美國 FTC 達成 10 億美元和解，將允許學校與家長關閉搜尋引擎 AI 功能",
+        "bullets": [
+          "Google 同意支付 10 億美元與美國聯邦貿易委員會（FTC）達成天價和解，解決有關搜尋引擎 AI 功能的監管爭議。",
+          "Google 一改過往「AI 與搜尋不可分割」的立場，承諾未來將允許學校管理員與家長自由關閉教育產品與搜尋引擎中的 AI 摘要功能。",
+          "和解協議也針對演算法對未成年人的資訊干擾與隱私保護提出了更嚴格的限制規範。"
+        ],
+        "analysis": "此項巨額和解不僅創下 FTC 對 AI 搜尋監管的罰款紀錄，也確立了教育領域與未成年人使用 AI 服務時必須保有「AI 開關選擇權」的法律先例。",
+        "url": "https://technews.tw/2026/12/17/google-pays-1-billion-ftc-settlement/",
+        "related_history": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "generated_at": "2026-12-16T18:56:40+08:00",
     "items": [
