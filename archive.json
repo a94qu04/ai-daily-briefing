@@ -1,5 +1,150 @@
 [
   {
+    "date": "2026-12-19",
+    "generated_at": "2026-12-19T11:46:14+08:00",
+    "items": [
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "Anthropic 市值突破 2 兆美元！納入那斯達克 100 指數再添成長動能",
+        "bullets": [
+          "人工智慧公司 Anthropic 股價大漲 12%，市值首度正式突破 2 兆美元大關。",
+          "在資本市場表現強勁的同時，Anthropic 也順利納入那斯達克 100 指數成分股。",
+          "華爾街分析師與市場資金對其商業化進展與營收增長抱持高度期待與加速押注。"
+        ],
+        "analysis": "Anthropic 市值跨越 2 兆美元里程碑並入選那斯達克 100，顯示頂級 AI 實驗室正逐漸從純技術競賽轉型為具備巨額市值支撐的重量級科技巨頭。",
+        "url": "https://finance.technews.tw/2026/12/19/anthropics-market-cap-surpasses-2-trillion/",
+        "related_history": [
+          {
+            "date": "2026-12-14",
+            "title": "那指 100 換股名單出爐：Anthropic 成功入列，CoreWeave 遭到剔除",
+            "relation": "延續先前 Anthropic 納入那斯達克 100 指數的財務動態，其市值於本週進一步突破 2 兆美元。"
+          },
+          {
+            "date": "2026-11-23",
+            "title": "Anthropic 完成史上最大 IPO 手握鉅額現金儲備",
+            "relation": "呼應先前完成歷史最大規模 IPO 後，其上市後的市值與資本市場表現持續受到高度關注。"
+          }
+        ]
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "OpenAI 推 GPT-Live-1.2，ChatGPT 語音可邊說話邊看即時影像與分享螢幕",
+        "bullets": [
+          "OpenAI 推出全新語音模型更新版本 GPT-Live-1.2，大幅強化即時互動能力。",
+          "支援使用者在聆聽與對話的同時，流暢處理手機鏡頭捕捉到的即時影像或螢幕畫面。",
+          "此功能同步下放至多個桌面與行動應用端，提升 AI 代理的多模態實時應用體驗。"
+        ],
+        "analysis": "GPT-Live-1.2 的推出象徵語音互動正全面邁向高頻寬、低延遲的即時視訊原生時代，大幅拉開與傳統文字或單純語音助理的差距。",
+        "url": "https://technews.tw/2026/12/19/openai-gpt-live-1-2-chatgpt-voice-real-time-video-screen-sharing/",
+        "related_history": [
+          {
+            "date": "2026-12-12",
+            "title": "OpenAI 發布 GPT-6.3 Astra 旗艦模型，原生支援影音多模態理解",
+            "relation": "延續 OpenAI 在即時影音多模態理解與語音互動技術上的持續叠代與產品更新。"
+          }
+        ]
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "Google 推出 Gemini Helium 模型，稱可將部分程式開發成本降低 20% 至 30%",
+        "bullets": [
+          "Google 發表全新 Gemini Helium 模型，主要鎖定程式除錯與多步驟辦公自動化任務。",
+          "官方宣稱能顯著加快程式開發回合速度，並替企業節省 20% 至 30% 的開發成本。",
+          "目標直指企業級軟體工程與高重複性日常辦公場景，全面搶佔生產力工具市場。"
+        ],
+        "analysis": "Google 藉由推出 Helium 模型切入開發者痛點，透過降低成本與提升迭代速度，加速 AI 在軟體工程領域的商業落地。",
+        "url": "https://technews.tw/2026/12/19/google-gemini-helium-model-cuts-dev-costs/",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "技嘉土城 AI 算力中心開幕：葉培城直球回應轉運風波，GB300 新機台與商用算力搶手滿載",
+        "bullets": [
+          "技嘉旗下專攻 AI 伺服器的技鋼科技正式啟用位於土城的全新 AI 算力中心。",
+          "董事長葉培城親自出席並針對近期市場轉運風波進行說明，強調業務運作穩健。",
+          "最新 GB300 伺服器新機台進駐後備受市場青睞，商用算力租賃需求呈現滿載狀態。"
+        ],
+        "analysis": "台灣硬體大廠加速布局地端與租賃算力中心，展現台廠在先進 AI 伺服器硬體整合與算力服務化轉型的實質成果。",
+        "url": "https://finance.technews.tw/2026/12/19/gigabyte-computing-power-rental-yeh-pei-cheng-controversy/",
+        "related_history": [
+          {
+            "date": "2026-12-10",
+            "title": "技鋼自有算力中心啟用，技嘉集團跨足 GPU 算力租賃市場",
+            "relation": "延續先前技鋼啟用土城算力中心的後續營運進展與新機台滿載動態。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "華為 AI 晶片擴產遭遇 HBM 瓶頸，客戶被要求自備記憶體",
+        "bullets": [
+          "受美國持續收緊高頻寬記憶體（HBM）出口管制影響，華為 AI 晶片擴產計畫面臨嚴峻挑戰。",
+          "知情人士指出，華為近期已開始要求部分下游客戶必須「自備記憶體」才能交貨。",
+          "突顯中國本土供應鏈在先進 AI 晶片關鍵零組件取得上仍存在難以突破的結構性瓶頸。"
+        ],
+        "analysis": "在美中科技戰與 HBM 禁令雙重夾擊下，中國 AI 晶片廠的產能擴張速度受到實質制約，供應鏈韌性面臨嚴格考驗。",
+        "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "The Verge AI",
+        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "bullets": [
+          "美國聯邦貿易委員會（FTC）與司法部（DOJ）共同發布最新反壟斷政策聲明。",
+          "針對科技巨頭近年盛行、透過收購新創公司同時獲取頂尖人才與技術的「逆向人才併購（reverse acquihires）」進行規範。",
+          "明文規定這類交易未來必須接受嚴格的反壟斷審查與申報，防堵規避法規漏洞。"
+        ],
+        "analysis": "美國反壟斷機關將監管矛頭指向 AI 時代常見的變相併購手法，勢必將增加科技巨頭透過買下新創團隊來鞏固 AI 技術優勢的法律成本與不確定性。",
+        "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "TechCrunch AI",
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "bullets": [
+          "數位權利團體電子前哨基金會（EFF）公開呼籲 Google，應讓所有使用者都能一鍵關閉搜尋引擎中的 AI 生成摘要。",
+          "EFF 同步推出一款免費的瀏覽器擴充功能，可自動替用戶從 Google 與 Bing 搜尋結果中移除 AI 摘要內容。",
+          "此舉旨在捍衛使用者的自主選擇權，並對大型搜尋引擎強行推動 AI 內容的做法表達抗議。"
+        ],
+        "analysis": "隨著搜尋引擎全面導入生成式 AI，隱私與介面主導權的爭議持續升溫，民間權利團體的介入凸顯消費者對被迫接受 AI 內容的反彈正在檯面化。",
+        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "related_history": [
+          {
+            "date": "2026-12-17",
+            "title": "Google 與美國 FTC 達成 10 億美元和解，將允許學校與家長關閉搜尋引擎 AI 功能",
+            "relation": "延續外界對於搜尋引擎強制導入 AI 功能的爭議，權利團體進一步推動全面關閉選項與工具。"
+          }
+        ]
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "The Verge AI",
+        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+        "bullets": [
+          "Anthropic 官方表示，其 Claude AI 代理在生物學領域已自主生成了「數萬項」潛在的新科學發現與猜想。",
+          "為了驗證這些理論是否符合現實，公司宣布撥款高達 1 億美元設立補助金計畫。",
+          "號召全球人類科學家將 Claude 提出的學術猜想帶進實驗室進行實質的科學驗證。"
+        ],
+        "analysis": "此舉標誌著 AI 代理正從虛擬對話走向嚴謹的前沿自然科學研究，透過資助人類科學家進行實驗，試圖跨越 AI 理論發現與實體科學突破之間的鴻溝。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+        "related_history": [
+          {
+            "date": "2026-12-18",
+            "title": "Anthropic 公開 Claude 代理提出的數百項生物學「猜想」，撥 1 億美元請科學家驗證",
+            "relation": "延續 Anthropic 釋出生物學預測猜想並提供資金尋求科學界實驗驗證的最新進展。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "generated_at": "2026-12-18T11:51:04+08:00",
     "items": [
