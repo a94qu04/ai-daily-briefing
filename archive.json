@@ -1,5 +1,119 @@
 [
   {
+    "date": "2026-12-20",
+    "generated_at": "2026-12-20T11:33:28+08:00",
+    "items": [
+      {
+        "category": "政策法規與資安隱私",
+        "source": "TechCrunch AI",
+        "title": "美國聯邦航空總署 AI 系統上線惹議，航管人員抱怨混亂與挫折",
+        "bullets": [
+          "聯邦航空總署（FAA）的航管人員指出，匆忙整合名為 SMART 系統的 AI 工具造成現場混亂。",
+          "基層人員表示，該 AI 系統在實務操作上並未減輕負擔，反而讓航管調度感到困惑與挫折。"
+        ],
+        "analysis": "此事件凸顯高安全標準的關鍵基礎設施在導入 AI 時，若缺乏完善的員工培訓與實地測試，極易引發前線人員的強烈反彈。",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "related_history": [
+          {
+            "date": "2026-12-14",
+            "title": "防範 AI 攻擊風險，美國總統川普下令聯邦機關 90 天內全面盤點資安漏洞",
+            "relation": "呼應聯邦政府各機關在快速推動 AI 導入與自動化時，面臨的內部營運衝擊與安全監管挑戰。"
+          }
+        ]
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "TechCrunch AI",
+        "title": "Anthropic 嚴格限制 AI 安全研究引發爭議：是為了安全防護還是打壓對手？",
+        "bullets": [
+          "Anthropic 近期採取更嚴格的 AI 研究限制措施，坦言這項決定可能在業界不受歡迎。",
+          "外界質疑此舉究竟是基於負責任的前沿 AI 安全考量，還是為了限制競爭對手的發展空間。"
+        ],
+        "analysis": "隨著前沿模型競爭白熱化，領先廠商藉由安全名義調整研發策略，正在引發市場對於技術壟斷與開放性受限的辯論。",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "related_history": [
+          {
+            "date": "2026-12-09",
+            "title": "Anthropic 收緊 Claude 使用限制，嚴禁破解加密技術",
+            "relation": "延續 Anthropic 近期逐步收緊技術使用邊界與研究規範的政策走向。"
+          }
+        ]
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "OpenAI 語音操控電腦功能 Skydive 推出 Windows 版，Plus 用戶每週免費試用一小時",
+        "bullets": [
+          "OpenAI 宣布其語音操控電腦模式 Skydive 正式登陸 Windows 桌面應用程式。",
+          "ChatGPT Plus 訂閱用戶可享有每週一小時的免費試用額度，擴大跨平台桌面自動化應用。"
+        ],
+        "analysis": "透過將語音電腦操控功能下放至 Windows 系統，OpenAI 正加速把 AI 代理從對話框推向作業系統層級的實際互動。",
+        "url": "https://technews.tw/2026/12/19/openai-skydive-windows-plus-users-free-trial/",
+        "related_history": [
+          {
+            "date": "2026-12-19",
+            "title": "OpenAI 推 GPT-Live-1.2，ChatGPT 語音可邊說話邊看即時影像與分享螢幕",
+            "relation": "展示 OpenAI 持續推進即時語音與畫面互動功能的產品更新脈絡。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "AI 接手例行工作後，專家呼籲企業重新設計留給人的任務",
+        "bullets": [
+          "專家指出，雖然 AI 代理能在數秒內處理完例行事務，卻可能把耗時數小時的棘手案件留給專業人員。",
+          "企業必須重新檢視人力工作流程與任務分配，避免專業人員面臨更高強度的心理與工作負擔。"
+        ],
+        "analysis": "當 AI 代理普及後，企業不能僅以「自動化取代人力」思考，更需針對留存的複雜例外任務重新設計組織作業模式。",
+        "url": "https://finance.technews.tw/2026/12/19/when-ai-takes-the-routine-work-redesign-what-remains/",
+        "related_history": []
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "便宜 270 倍、速度快 100 倍，Memories.ai 推視覺模型套件正面挑戰 OpenAI Astra",
+        "bullets": [
+          "總部位於舊金山的 AI 研究團隊 Memories.ai 推出名為 Memories Re 的視覺模型套件。",
+          "該模型主打成本較同級產品便宜 270 倍且速度快 100 倍，直接向 OpenAI Astra 發動挑戰。"
+        ],
+        "analysis": "推論成本與速度正成為各家視覺模型分勝負的關鍵戰場，平價高效能架構有助於加速機器人與邊緣視覺的落地。",
+        "url": "https://technews.tw/2026/12/19/robot-vision-model-breakthrough/",
+        "related_history": [
+          {
+            "date": "2026-12-12",
+            "title": "OpenAI 發布 GPT-6.3 Astra 旗艦模型，原生支援影音多模態理解",
+            "relation": "Memories.ai 推出的新視覺模型套件，明顯是針對市場上的旗艦級多模態模型進行性價比挑戰。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "ICEYE 雷達衛星結合 LUMI 超級電腦，加速洪災野火應變",
+        "bullets": [
+          "芬蘭衛星業者 ICEYE 利用火箭擴充合成孔徑雷達（SAR）衛星星系，強化全天候觀測能力。",
+          "透過結合 LUMI 超級電腦的強大算力，大幅縮短災害發生時的資料處理時間以加速應變。"
+        ],
+        "analysis": "結合高解析度雷達衛星與超級電腦的高效運算，正成為全球應對極端氣候與災害即時預警的重要基礎設施。",
+        "url": "https://technews.tw/2026/12/19/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-18/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "TechCrunch AI",
+        "title": "a16z 投資人 Martin Casado：我們不該對 AI 資安末日過度恐慌",
+        "bullets": [
+          "知名創投 Andreessen Horowitz 的頂尖 AI 投資人 Martin Casado 表示，資安並非他對 AI 最擔憂的領域。",
+          "儘管 AI 帶來諸多變數，但他認為現有的資安防禦架構與調適能力足以應對多數新型威脅。"
+        ],
+        "analysis": "在市場頻傳 AI 遭駭客濫用的焦慮氛圍中，創投界的樂觀觀點為產業理性評估真實資安風險提供不同視角。",
+        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "related_history": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "generated_at": "2026-12-19T11:46:14+08:00",
     "items": [
