@@ -1,5 +1,135 @@
 [
   {
+    "date": "2026-12-22",
+    "generated_at": "2026-12-22T13:27:17+08:00",
+    "items": [
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "防堵自家漏洞！美商務部擬祭新規，禁止中企使用美國雲端服務",
+        "bullets": [
+          "美國商務部為封堵既有晶片出口管制的漏洞，計畫祭出全新法規，全面禁止中國企業透過美國雲端運算服務存取高階算力。",
+          "此舉旨在防止中企利用遠端租用算力的方式，規避實體晶片禁令來進行前沿 AI 模型的訓練與推論。"
+        ],
+        "analysis": "美國對中國的 AI 管制正從硬體晶片延伸至軟體與算力基礎設施，這將徹底斷絕中國企業透過海外雲端變相取得美國算力的途徑。",
+        "url": "https://technews.tw/2026/12/22/ai-us-cloud-access/",
+        "related_history": [
+          {
+            "date": "2026-11-16",
+            "title": "美國遠端存取新規防堵中國租用 AI 算力，新加坡、馬來西亞等 5 國晶片出口改採許可制",
+            "relation": "美國商務部進一步緊縮對中雲端存取與遠端算力的管制新規，延續先前防堵跨境租用算力漏洞的政策方向。"
+          },
+          {
+            "date": "2026-12-18",
+            "title": "防堵 AI 晶片走私，美國擬祭出強制追蹤及停用新規",
+            "relation": "呼應美國政府近期全面封堵 AI 晶片與算力外流的連續性法規與監管布局。"
+          }
+        ]
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "OpenAI 推出 GPT-6.2 Cyber 並放寬資安人員使用限制，費用未公布",
+        "bullets": [
+          "OpenAI 正式推出專為資安防禦設計的 GPT-6.2 Cyber 模型，並針對通過審核的專業資安團隊放寬使用權限。",
+          "此舉有效減少了旗下模型過去因過度審查而拒絕執行資安防護任務的情況，協助企業更快速修補系統漏洞。"
+        ],
+        "analysis": "面對資安防禦的急迫性，OpenAI 開始有條件地鬆綁高階模型的防護限制，有助於企業防衛日益猖獗的 AI 自動化攻擊。",
+        "url": "https://technews.tw/2026/12/22/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "related_history": []
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "傳 DeepSeek 將首次向一般用戶收費，按用量計費",
+        "bullets": [
+          "中國 AI 獨角獸 DeepSeek 傳出將打破以往免費策略，首次針對一般終端用戶推出按實際用量計費的付費服務。",
+          "此轉變顯示高昂的推論算力成本與商業化壓力，正逼使以高性價比聞名的中國 AI 業者逐步走向實質獲利模式。"
+        ],
+        "analysis": "DeepSeek 的收費轉向象徵全球 AI 市場正全面擺脫早期燒錢補貼的階段，轉而聚焦於真實的單筆使用成本與商業變現能力。",
+        "url": "https://technews.tw/2026/12/22/deepseek-reportedly-plans-first-paid-service-for-general-users/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "惡意技能攻占 skills.sh 熱門榜，Windows 使用者密碼恐遭竊",
+        "bullets": [
+          "資安研究發現，提供 AI 代理使用的 skills.sh 平台遭到惡意灌水，逾 8,000 個熱門技能被植入資安竊密程式。",
+          "當使用者信任並將這些惡意技能加入代理後，攻擊者便能悄悄竊取 Windows 系統中的使用者密碼與敏感資料。"
+        ],
+        "analysis": "隨著 AI 代理生態系的快速擴張，第三方外掛技能已成為駭客入侵終端裝置的全新高風險破口，資安防護必須從基礎設施延伸至代理外掛。",
+        "url": "https://infosecu.technews.tw/2026/12/22/massive-campaign-on-skills-sh-uses-over-8000-top-rated-malicious-skills-to-deliver-a-windows-infostealer/",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "記憶體占平價手機物料成本近六成，低價 Android 機型面臨消失危機",
+        "bullets": [
+          "受全球 AI 基礎建設排擠效應影響，記憶體晶片面臨嚴重短缺與價格飆漲，目前已占平價手機物料成本將近 60%。",
+          "市調機構指出，這波記憶體危機正嚴重侵蝕低價 Android 手機的利潤空間，平價機型面臨前所未有的生存危機。"
+        ],
+        "analysis": "AI 資料中心對高頻寬記憶體與伺服器 DRAM 的瘋狂需求，已經產生強烈的外部溢出效應，對消費性電子產品的成本結構造成劇烈衝擊。",
+        "url": "https://technews.tw/2026/12/22/how-the-ram-crisis-is-destroying-budget-friendly-tech/",
+        "related_history": [
+          {
+            "date": "2026-12-17",
+            "title": "三星示警 AI 推論時代結構性危機，預告 2030 年全球記憶體產能仍將供不應求",
+            "relation": "呼應記憶體市場因 AI 需求暴增而引發的結構性短缺與成本飆漲壓力。"
+          },
+          {
+            "date": "2026-11-27",
+            "title": "記憶體價格暴漲 500%，中小電子廠翻遍 eBay、聯繫數百家掮客找貨",
+            "relation": "延續中小電子廠與平價消費性硬體面臨記憶體暴漲與缺料危機的市場動態。"
+          }
+        ]
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "「DeClaude」爭議未歇，Anthropic 新推出 Opus / Sonnet 5.6 雙模型",
+        "bullets": [
+          "面對近期的「DeClaude」爭議與外界對研究限制的批評，Anthropic 正式推出 Claude Opus 5.6 與 Claude Sonnet 5.6 雙模型。",
+          "新模型在維持原有價格的同時，進一步強化了日常程式編寫與專業工作的處理效能。"
+        ],
+        "analysis": "Anthropic 在面臨競爭壓力與安全限制爭議之際，透過穩定更新主力模型來鞏固其在開發者市場的地位。",
+        "url": "https://technews.tw/2026/12/22/anthropic-launches-opus-5-6-and-sonnet-5-6/",
+        "related_history": [
+          {
+            "date": "2026-12-21",
+            "title": "輝達與馬斯克批評 Anthropic 限制 Claude 協助 AI 預訓練研究",
+            "relation": "呼應 Anthropic 近期因模型限制而引發的產業爭議與最新模型發布背景。"
+          }
+        ]
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "輝達、亞馬遜等科技巨頭搶聘能源交易員，Anthropic 開最高 48.5 萬美元年薪",
+        "bullets": [
+          "為了解決 AI 資料中心龐大的電力需求，輝達、亞馬遜、甲骨文、OpenAI 及 Anthropic 等科技巨頭紛紛重金搶聘能源交易員。",
+          "其中 Anthropic 開出高達 48.5 萬美元的年薪，顯示科技業確保現地發電與電力網存取的競爭已進入白熱化階段。"
+        ],
+        "analysis": "AI 競爭的本質已逐漸轉為能源競賽，科技公司跨界招募電力與能源交易專業人才，凸顯算力擴張正面臨嚴峻的電力供應瓶頸。",
+        "url": "https://finance.technews.tw/2026/12/22/nvidia-amazon-and-other-tech-firms-hire-energy-traders-for-ai/",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "TechCrunch AI",
+        "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+        "bullets": [
+          "AI 購物代理 Instinct 宣布與亞馬遜達成合作，成為首款獲准將亞馬遜商品列表納入推薦的第三方個人 AI 助理。",
+          "雖然該代理允許用戶瀏覽並挑選亞馬遜商品，但最後結帳與付款步驟仍必須透過亞馬遜自身的 Alexa 系統完成。"
+        ],
+        "analysis": "亞馬遜透過開放部分瀏覽權限並將結帳留在自家生態系內，成功在 AI 代理商機與自身電商平台的掌控權之間取得平衡。",
+        "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+        "related_history": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "generated_at": "2026-12-21T11:51:56+08:00",
     "items": [
