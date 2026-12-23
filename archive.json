@@ -1,5 +1,121 @@
 [
   {
+    "date": "2026-12-23",
+    "generated_at": "2026-12-23T12:42:03+08:00",
+    "items": [
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "美國會通過最嚴晶片管制法案，學者預期中國 AI 發展將放緩",
+        "bullets": [
+          "美國國會正式通過加強管制先進 AI 晶片出口的包裹法案，總統川普對是否簽署表示「再看看」。",
+          "新法案旨在全面封鎖阿里巴巴、騰訊與字節跳動等中國科技巨擘取得先進算力與高階晶片管道。",
+          "分析師與學者指出，此舉將使中國人工智慧發展速度明顯放緩，衝擊並擴大至全球設備商與美國盟友。"
+        ],
+        "analysis": "美國進一步收緊出口管制將迫使中國加速自主化晶片替代，並重塑全球半導體供應鏈的動態與地緣政治版圖。",
+        "url": "https://technews.tw/2026/12/23/us-congress-passes-strict-chip-controls-china-ai-slowdown/",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "英特爾傳在中國取得逾 200 萬顆 AI 晶片採購承諾，潛在規模上看 220 億美元",
+        "bullets": [
+          "路透引述知情人士報導，英特爾已在中國市場獲得包含字節跳動等大廠的重大 AI 晶片採購承諾。",
+          "潛在訂單規模高達 220 億美元，總計超過 200 萬顆晶片需求備受市場關注。",
+          "此舉發生在美國國會通過嚴格晶片出口管制的敏感時刻，引發業界對合規與供應鏈走向的高度討論。"
+        ],
+        "analysis": "在美中科技對抗加劇之際，英特爾試圖透過大單鞏固其在中國市場的地位，但也可能面臨來自華府法規的進一步審視。",
+        "url": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/",
+        "related_history": []
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "Google DeepMind 推出內建「安全監督代理」，執行前即時把關防範提示詞注入",
+        "bullets": [
+          "Google DeepMind 發表全新的「安全監督代理」機制，旨在模型執行指令前進行即時安全把關。",
+          "新機制能有效預防惡意提示詞注入與代理人越權等常見資安漏洞。",
+          "此舉為大型語言模型在邁向高度自動化代理（Agentic AI）的過程中，提供更為穩固的防線。"
+        ],
+        "analysis": "隨著 AI 代理具備更強大的系統操作權限，事前即時審查與安全監督已成為各大實驗室防範自主失控的核心解方。",
+        "url": "https://infosecu.technews.tw/2026/12/23/intel-ceo-lip-bu-tan-son-found-venture-capital/",
+        "related_history": []
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "TechCrunch AI",
+        "title": "Meta 推出 Muse Network 串聯好友助理，引發印度非營利組織反壟斷抗議",
+        "bullets": [
+          "Meta 允許使用者的 Muse AI 助理相互溝通與協作，實現跨個人與社交圈的背景資訊交換。",
+          "印度有非營利組織向競爭監管機構提出申訴，要求封鎖 WhatsApp 上的 Muse 整合，除非開放其他競爭對手 AI 助理。",
+          "此功能同時拓展了代理式 AI 在社交網路與日常排程上的應用場景。"
+        ],
+        "analysis": "Meta 藉由社交優勢將 AI 助理生態系深度綁定社群平台，但也迅速招致平台壟斷與市場公平競爭的法律挑戰。",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-ask-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "鴻海子公司攜川崎重工在台成立 AI 機器人公司，首攻製造與醫療應用",
+        "bullets": [
+          "鴻海集團旗下廣宇科技與日本川崎重工簽署合作備忘錄，正式在台成立實體 AI 機器人公司。",
+          "雙方將結合鴻海的製造優勢與川崎重工的機器人技術，首波主攻智慧製造與醫療照護領域。",
+          "此舉顯示鴻海集團正加速布局實體 AI（Physical AI）市場，深化高附加價值應用。"
+        ],
+        "analysis": "鴻海透過跨國結盟切入實體 AI 機器人供應鏈，有助於將其龐大的製造場域經驗轉化為標準化軟硬體解決方案。",
+        "url": "https://finance.technews.tw/2026/12/22/foxconn-panpi-physical-ai/",
+        "related_history": []
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "金融時報：Anthropic 內部預估，能自我改進的 AI 最快明年夏天出現",
+        "bullets": [
+          "《金融時報》引述知情人士報導，Anthropic 內部預估具備無人介入、大幅自我改進能力（RSI）的 AI 系統最快於 2027 年夏天問世。",
+          "這項技術突破將大幅縮短模型迭代週期，但也伴隨高度不可預測性與資安風險。",
+          "各大前沿實驗室正密集評估自我改進模型對現有安全護欄的衝擊。"
+        ],
+        "analysis": "AI 模型若具備自主升級能力，將使技術發展進入指數級成長的奇異點，同時也對人類控制權帶來極大的治理考驗。",
+        "url": "https://infosecu.technews.tw/2026/12/22/anthropic-expects-self-improving-ai-to-arrive-by-next-summer/",
+        "related_history": [
+          {
+            "date": "2026-11-03",
+            "title": "Anthropic 警告已逼近 RSI 臨界點，AI 自我改進能力引發安全疑慮",
+            "relation": "延續先前 Anthropic 對遞歸自我改進（RSI）臨界點的示警，此次報導進一步揭露具體的時間表預估。"
+          }
+        ]
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "四大科技巨頭 2025 年用電排放增加二成，Google 年增 37% 居冠",
+        "bullets": [
+          "《金融時報》分析企業揭露資料指出，亞馬遜、Google、Meta 與微軟的未調整能源使用排放量大增約兩成。",
+          "其中 Google 的碳排放量較前一年大增 37%，居四大科技巨頭之冠。",
+          "生成式 AI 與資料中心算力需求的爆炸性成長，使科技業的永續減碳目標面臨嚴重挑戰。"
+        ],
+        "analysis": "AI 算力擴張帶來的龐大電力與碳排壓力，正迫使科技巨頭加速尋找核能與綠能解方，否則將面臨嚴格的環保法規與社會壓力。",
+        "url": "https://technews.tw/2026/12/23/big-tech-emissions-soar-on-growing-ai-demand/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "蘋果升級 iOS 27.3，為 AI 編輯照片加上可驗證數位簽章",
+        "bullets": [
+          "蘋果持續強化 Apple Photos 的內容透明度，隨著 iOS 27.3 正式釋出，為 AI 編輯影像導入可驗證的數位簽章機制。",
+          "新功能延續隱形浮水印精神，讓使用者能精準識別照片是否經過人工智慧修改。",
+          "此舉旨在防範深度偽造（Deepfake）影像濫用，提升數位內容的真實性與可信度。"
+        ],
+        "analysis": "科技巨頭正透過作業系統層級的原生數位簽章與驗證標準，聯手打擊日益猖獗的 AI 影像造假與資訊戰威脅。",
+        "url": "https://technews.tw/2026/12/23/ios-27-3-digital-id-photos-ai-editing-transparency/",
+        "related_history": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "generated_at": "2026-12-22T13:27:17+08:00",
     "items": [
