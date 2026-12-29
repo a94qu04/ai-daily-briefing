@@ -1,5 +1,150 @@
 [
   {
+    "date": "2026-12-29",
+    "generated_at": "2026-12-29T13:50:40+08:00",
+    "items": [
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "輝達研究員透露開發約 2 兆參數旗艦模型，拚 2027 年稍晚推出",
+        "bullets": [
+          "輝達預訓練研究員 George Grigorev 透露，公司正研發總參數高達 2 兆、活躍參數約 1,000 億的旗艦 AI 模型 Nemotron。",
+          "該模型採用混合專家（MoE）架構，著重於提升長文本上下文處理與邏輯推理能力。",
+          "目標於 2027 年下半年正式推出，展現輝達不僅發展硬體算力，也積極布局前沿軟體生態。"
+        ],
+        "analysis": "輝達開發 2 兆參數模型顯示其試圖從單純硬體賣家，升級為掌握核心基底模型與軟硬整合生態系的全方位 AI 巨頭。",
+        "url": "https://technews.tw/2026/12/29/nvidias-pretraining-researcher-george-grigorev-reveals-a-2t-parameter-nemotron-ai-model-is-currently-in-development-slated-to-launch-in-2027/",
+        "related_history": []
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "博通扮演領頭羊，ASIC 晶片 2027 年出貨將首度超越 GPU",
+        "bullets": [
+          "根據瑞穗證券最新預測，由於各大雲端服務巨頭積極開發自研晶片，客製化 ASIC 出貨量將於 2027 年首度超過 GPU。",
+          "博通作為 ASIC 設計領頭羊，受惠於科技巨頭降本增效需求，市佔率持續攀升。",
+          "此趨勢預期將帶動台廠 ASIC 設計服務、晶圓代工與先進封裝等三層供應鏈迎來新商機。"
+        ],
+        "analysis": "雲端巨頭為降低對輝達高昂 GPU 的依賴，加速自研 ASIC 轉型，這將重塑 AI 晶片市場版圖並嘉惠相關代工供應鏈。",
+        "url": "https://finance.technews.tw/2026/12/29/led-by-broadcom-asic-chip-shipments-set-to-surpass-gpus-by-2027/",
+        "related_history": [
+          {
+            "date": "2026-11-30",
+            "title": "亞馬遜加速布局自研 AI 晶片對外銷售，Trainium3 主打高性價比正面挑戰輝達",
+            "relation": "反映雲端巨頭加速研發與擴展自研 ASIC 晶片以降低對 GPU 依賴的產業趨勢。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "輝達 AI 晶片恐吃掉全球 9% EUV 產能！HBM 占大半需求，ASML 設備供應告急",
+        "bullets": [
+          "AI 算力需求帶動 GPU 與高頻寬記憶體（HBM）產能擴增，預估輝達晶片生產將於 2027 年第二季消耗全球 9% 的 EUV 產能。",
+          "其中 HBM 記憶體的製造過程佔據大量 EUV 微影設備運量，成為設備需求暴增的主因之一。",
+          "ASML 先進微影設備交期受此影響持續拉長，半導體製造供應鏈設備面臨緊張局勢。"
+        ],
+        "analysis": "AI 晶片與 HBM 對先進微影設備的驚人吞吐量，使半導體上游設備商 ASML 成為決定全球算力產能釋放速度的關鍵瓶頸。",
+        "url": "https://technews.tw/2026/12/29/nvidia-ai-chips-euv-capacity-by-q2-2027/",
+        "related_history": [
+          {
+            "date": "2026-11-28",
+            "title": "台積電 3 奈米與 CoWoS 雙重吃緊，AI 產能爭奪戰白熱化",
+            "relation": "延續先前先進製程與封裝產能緊繃的討論，進一步揭露 EUV 設備供應瓶頸。"
+          }
+        ]
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "蘋果 Depth Pro 2 模型可用一般相機估算實際距離，授權僅限非商業研究",
+        "bullets": [
+          "蘋果機器學習團隊推出 Depth Pro 2 模型，僅憑單張普通相機影像即可精準估算各畫素的實際物理距離。",
+          "該技術無需仰賴光達（LiDAR）或雙鏡頭模組，大幅降低空間深度感知與 3D 重建的硬體門檻。",
+          "蘋果目前僅將 Depth Pro 2 授權用於非商業研究，尚未開放商業化應用。"
+        ],
+        "analysis": "單鏡頭精準深度估算的技術突破，未來若下放至 iPhone 或 AR 裝置，將顯著提升單眼視覺的空間運算能力。",
+        "url": "https://technews.tw/2026/12/29/apples-depth-pro-2-could-teach-your-iphone-camera-some-new-tricks/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "The Verge AI",
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "bullets": [
+          "美國總統川普表態不會簽署國會通過的《出口管制現代化法案》，但會允許該法案在無簽署狀態下自動生效。",
+          "川普於 Truth Social 發文批評該法案「方向有誤」，警告加碼限制對中 AI 晶片出口將嚴重損害美中關係。",
+          "該法案預計於 2027 年 1 月 2 日正式上路，進一步擴大限制先進 AI 晶片及軟體技術出口至中國。"
+        ],
+        "analysis": "川普採「不簽署放行」態度折射出美國政壇對中科技打壓與維持經貿外交靈活度之間的矛盾與地緣政治拉扯。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "related_history": [
+          {
+            "date": "2026-12-28",
+            "title": "川普不簽署亦不否決 美國 AI 晶片出口管制新規將於 1 月 2 日生效",
+            "relation": "追蹤川普政府對該晶片出口管制法案的最新公開表態與法案生效動態。"
+          },
+          {
+            "date": "2026-12-26",
+            "title": "美國即將簽署新晶片出口管制法案，全球半導體供應鏈再添變數",
+            "relation": "記載該出口管制法案由國會送交總統審署至最終直接生效的延續過程。"
+          }
+        ]
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "遭批「間諜軟體」，Claude 桌面版移除 Umber Finch 隱藏模組",
+        "bullets": [
+          "Anthropic 釋出新版 Claude 桌面應用程式，緊急移除了名為 Umber Finch 的隱密裝置檢查模組。",
+          "該模組先前未向使用者揭露即自動運行，引發資安社群質疑其具備間諜軟體性質與侵犯隱私嫌疑。",
+          "Anthropic 表示該模組原本僅用於防詐欺測試，並承認在透明度與用戶知情權上處理不當。"
+        ],
+        "analysis": "即便主打 AI 安全的企業，若在用戶端軟體隱匿蒐集資料模組，亦會迅速引發信任危機，凸顯 AI 工具隱私合規透明度的重要性。",
+        "url": "https://infosecu.technews.tw/2026/12/29/anthropic-updates-claude-desktop-to-remove-a-recent-fraud-prevention-test/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "AI 代理助攻入侵五個遊戲下載網站，將合法下載檔案替換成惡意程式",
+        "bullets": [
+          "資安業者 Censys 揭露操俄語的攻擊者利用自主 AI 代理工具，成功滲透五個熱門遊戲與軟體下載網站。",
+          "駭客利用 AI 自動化尋找系統漏洞並執行滲透，將網站上的合法安裝檔替換為 Windows 惡意程式。",
+          "此事件證明 AI 代理已被資安威脅者實體運用，顯著降低了複雜網路攻擊的技術門檻與耗時。"
+        ],
+        "analysis": "自主 AI 代理參與實戰攻擊標誌著網路安全威脅的新階段，防守方未來必須導入自動化 AI 聯防才能對抗高速演化的攻擊腳本。",
+        "url": "https://infosecu.technews.tw/2026/12/29/attacker-uses-ai-to-hijack-five-gaming-and-software-download-sites-to-spread-windows-malware/",
+        "related_history": [
+          {
+            "date": "2026-12-27",
+            "title": "代理型 AI 讓攻擊更快更自動，企業資安須從「阻絕」轉向「韌性優先」",
+            "relation": "具體印證了攻擊者利用自主 AI 代理工具大幅自動化網路滲透攻擊的威脅。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "MiniMax 攜中國四家晶片設計軟體業者，強化 AI 驅動 EDA 工具",
+        "bullets": [
+          "中國 AI 開發商上海稀宇（MiniMax）與四家主要晶片設計軟體（EDA）業者達成合作。",
+          "雙方將 MiniMax 前沿大模型技術融入 EDA 工具，協助晶片工程師自動化設計流程並降低電路除錯時間。",
+          "此舉旨在加速中國本土半導體設計工具的智能化，突破外部先進 EDA 軟體的授權封鎖。"
+        ],
+        "analysis": "結合本土 AI 模型與 EDA 工具是中國半導體產業力求自主可控的重要一步，試圖以 AI 自動化彌補硬體製程的劣勢。",
+        "url": "https://technews.tw/2026/12/29/minimax-4-chinese-chip-software-ai-powered-eda-tools/",
+        "related_history": [
+          {
+            "date": "2026-12-24",
+            "title": "EDA 大廠加速導入加上 OpenAI 參戰，晶片前端設計邁向 AI 代理自動化",
+            "relation": "反映晶片設計（EDA）軟體全面導入 AI 代理升級自動化的全球產業趨勢。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "generated_at": "2026-12-28T12:39:44+08:00",
     "items": [
