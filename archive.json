@@ -1,5 +1,132 @@
 [
   {
+    "date": "2026-12-30",
+    "generated_at": "2026-12-30T12:50:58+08:00",
+    "items": [
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "Meta 首席 AI 長汪滔私下錄音曝光引爭議，批人類能力終將被 AI 超越",
+        "bullets": [
+          "Meta 29 歲首席 AI 長汪滔在一場矽谷新創私人會議中的語音紀錄遭外媒曝光。",
+          "汪滔在錄音中直言 AI 終將全面超越人類能力，並批評自家研發團隊內部管理陷入混亂。",
+          "事件曝光後汪滔已急忙向團隊致歉，坦承發言失態並試圖平息公務與內部信任危機。"
+        ],
+        "analysis": "此爭議反映出科技巨頭在高層管理與內部 AI 開發策略上的溝通困境，可能對 Meta 外部品牌形象與內部團隊士氣造成打擊。",
+        "url": "https://technews.tw/2026/12/30/frank-wang-slaps-mark-zuckerberg/",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "1X 家用人型機器人 Neo 開始出貨，首批僅限親友試用並取消遠端操控",
+        "bullets": [
+          "OpenAI 投資的挪威機器人新創 1X 宣佈年底前開始出貨旗下家用人形機器人 Neo。",
+          "首批交付對象僅限公司團隊成員與親友，旨在收集真實家居場景的操作數據與反饋。",
+          "1X 宣佈取消原規劃的真人遠端介入操控模式，全面改由自主 AI 模型獨立驅動運行。"
+        ],
+        "analysis": "移除遠端真人救援機制意味著 1X 對其具身 AI 模型有極高信心，為家用機器人從實驗走向大眾商業市場奠定關鍵里程碑。",
+        "url": "https://technews.tw/2026/12/30/1x-says-its-shipping-robots-to-friends-and-family-and-remote-operators-wont-control-them/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "Google 獨立雲端測試環境遭駭，Gemini 4 次世代模型程式碼副本遭竊",
+        "bullets": [
+          "Google 證實聖誕節期間其獨立雲端測試環境遭未知駭客組織入侵並竊取內部資料。",
+          "遭竊內容包含 Gemini 4 Hydrogen 與 Carbon 等兩款次世代 AI 模型之關鍵程式碼副本。",
+          "母公司 Alphabet 表示主要生產環境並未遭受影響，已對受入侵的雲端環境進行隔離防護。"
+        ],
+        "analysis": "前沿模型程式碼外流不僅威脅科技巨頭的核心技術護城河，也凸顯出雲端測試沙盒環境在模型資安防禦上的極大漏洞。",
+        "url": "https://infosecu.technews.tw/2026/12/30/google-s-standalone-cloud-test-environment-hosting-gemini-models-hit-by-cyber-intrusion/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "AI 駭客工具 Artex 引爆全球網攻潮，歐美醫療與金融機構防線失守",
+        "bullets": [
+          "名為 Artex 的新型 AI 駭客工具近日引發全球性網路攻擊，多國銀行與醫療機構受害。",
+          "該工具能透過自動化鏈接滲透手法迅速挖掘防禦死角，導致新加坡百萬筆個人資料外洩。",
+          "歐洲中央銀行透露年終假期期間資安通報案件急增，金融體系面臨嚴峻安全考驗。"
+        ],
+        "analysis": "自動化 AI 攻擊工具門檻大幅降低，使企業傳統防禦機制相形見拙，將推動全球網安預算朝主動式 AI 聯防加速移轉。",
+        "url": "https://infosecu.technews.tw/2026/12/30/ai-hacking-tool-artex-sweeps-globe/",
+        "related_history": [
+          {
+            "date": "2026-12-10",
+            "title": "駭客用 AI 框架 ARTEX 自動串接攻擊鏈，FBI 警告：最快 3 小時就外洩資料",
+            "relation": "延續先前 FBI 對 ARTEX 自動化攻擊鏈的警告，該 AI 工具如今已在全球擴大造成實質危害。"
+          },
+          {
+            "date": "2026-11-28",
+            "title": "不到 3 小時奪取特權，微軟揭中國與北韓駭客濫用開源 AI 框架 ARTEX",
+            "relation": "接續微軟先前揭露駭客濫用 ARTEX 框架的報告，顯示該 AI 工具已全面演化為大規模攻擊武器。"
+          }
+        ]
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "韓國晶片新創聯手發表 GPNPU 架構，結合 GPU 與 NPU 效率大增 33 倍",
+        "bullets": [
+          "韓國無晶圓半導體廠商 HyperVisualAI、SiliconArts 與 Neusag 聯手推出 GPNPU 架構。",
+          "該架構整合 GPU 的平行運算彈性與 NPU 的高效能推理，宣稱運算效率提升高達 33 倍。",
+          "聯盟旨在提供完全擺脫輝達 CUDA 生態系限制的替代解決方案，搶攻企業級硬體市場。"
+        ],
+        "analysis": "非 CUDA 陣營的架構創新反映市場對高性價比晶片的強烈渴望，若生態系順利建立將能分散極度集中於輝達的供應鏈風險。",
+        "url": "https://technews.tw/2026/12/30/a-33x-efficiency-gain-without-nvidias-cuda-chokehold/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "美國民主黨掌控國會後擬嚴管 AI 產業，馬斯克與奧特曼等五巨頭將赴國會作證",
+        "bullets": [
+          "隨著美國民主黨於明年 1 月接掌國會兩院，針對 AI 產業的嚴格監管法案已蓄勢待發。",
+          "國會已召集馬斯克、奧特曼等五位科技巨頭執行長於明年初前往國會出席聽證會。",
+          "審查重點將聚焦於資料中心能耗衝擊、電費飆漲問題以及前沿模型的國安與風險評估。"
+        ],
+        "analysis": "美方立法機構對 AI 基建與算力監管力道的加大，將顯著提高前沿 AI 研發機構的合規成本與資本支出計畫不確定性。",
+        "url": "https://technews.tw/2026/12/30/democrats-strict-ai-regulation-musk-tech-ceos-congress-testimony/",
+        "related_history": []
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "尼泊爾團隊展現模型壓縮突破，將 8979 參數語音 AI 塞入單一 QR Code",
+        "bullets": [
+          "尼泊爾新創團隊 Ampixa Labs 成功將一套完整文字轉語音（TTS）AI 模型極限壓縮。",
+          "該模型僅包含 8,979 個參數，得以直接編碼進單一張標準 QR Code 儲存空間中。",
+          "使用者無須下載任何 App 或連網，只需透過手機鏡頭掃描即可離線進行實時語音合成。"
+        ],
+        "analysis": "極端模型極簡化展示了邊緣運算與離線嵌入式應用的潛力，為低頻寬或無網路環境下的智慧互動開闢了全新可能。",
+        "url": "https://technews.tw/2026/12/30/ai-voice-model-single-qr-code/",
+        "related_history": []
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "「大賣空」原型麥可貝瑞示警 AI 資本支出觸頂，擬伺機避險空頭輝達",
+        "bullets": [
+          "知名投資人麥可貝瑞指出 AI 產業資本支出將於 2027 年見頂，恐嚴重衝擊投資回報。",
+          "貝瑞認為美股短期雖仍有創高可能，但長期基礎建設過剩的財務風險持續積聚。",
+          "他透露正密切監控市場動向，並規劃適當時機建立輝達（Nvidia）空單進行避險。"
+        ],
+        "analysis": "貝瑞的警告凸顯出資本市場對於雲端巨頭龐大算力資本支出回收期過長的擔憂，恐加劇半導體與 AI 概念股的波動性。",
+        "url": "https://finance.technews.tw/2026/12/30/michael-burry-warns-a-2027-ai-spending-peak-could-bring-years-of-pain/",
+        "related_history": [
+          {
+            "date": "2026-11-27",
+            "title": "AI 狂潮暗藏 2007 年次貸翻版！大賣空貝瑞示警：CDS 已拉響信用警報",
+            "relation": "延續先前針對 AI 信用風險與 CDS 警報的告誡，貝瑞進一步指出 2027 年將迎來 AI 支出頂峰。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "generated_at": "2026-12-29T13:50:40+08:00",
     "items": [
