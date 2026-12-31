@@ -1,5 +1,113 @@
 [
   {
+    "date": "2026-12-31",
+    "generated_at": "2026-12-31T12:55:24+08:00",
+    "items": [
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "字節跳動推出世界模型 SeedWorld，主打精準操控 4D 場景與機器人模擬訓練",
+        "bullets": [
+          "字節跳動發表全新世界模型 SeedWorld，支援使用者對 4D 虛擬場景進行精確控制與生成。",
+          "該模型主要應用於機器人的模擬訓練，旨在縮小虛擬環境與真實物理世界的落差。"
+        ],
+        "analysis": "隨著各大科技巨頭加速布局世界模型，透過高精度 4D 場景生成來訓練實體機器人已成為當前 AI 發展的重要技術賽道。",
+        "url": "https://technews.tw/2026/12/31/bytedance-releases-seedworld-world-model/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "Google Gemini 4 程式碼失竊，關鍵影響成謎與聯邦調查局介入",
+        "bullets": [
+          "Google 母公司 Alphabet 向美國證券交易委員會申報重大資安事件，確認次世代 Gemini 4 模型的程式碼遭到竊取。",
+          "知情人士指出聯邦調查局（FBI）已介入調查，事件引發外界對前沿 AI 模型安全防護的高度關注。"
+        ],
+        "analysis": "前沿 AI 模型的智慧財產權與程式碼遭到外洩，不僅暴露雲端與研發環境的資安死角，也可能加速競爭對手對核心架構的掌握。",
+        "url": "https://infosecu.technews.tw/2026/12/31/google-confirms-gemini-4-code-theft/",
+        "related_history": [
+          {
+            "date": "2026-12-30",
+            "title": "Google 獨立雲端測試環境遭駭，Gemini 4 次世代模型程式碼副本遭竊",
+            "relation": "延續先前 Google 獨立雲端測試環境遭駭客入侵、Gemini 4 原始碼遭竊的最新發展與官方申報動態。"
+          }
+        ]
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "輝達深度綁定 Neocloud 生態圈，分析師預警 2027 年恐爆併購潮",
+        "bullets": [
+          "外媒報導指出，輝達透過大量資金與資源深度投資多家中小型 AI 雲端運算業者（Neoclouds）。",
+          "隨著市場資金結構轉變與融資壓力浮現，分析師預警 2027 年該領域恐將面臨一波洗牌與併購潮。"
+        ],
+        "analysis": "輝達身為晶片供應商與生態系金主雙重角色，若新興雲端服務商因資金鏈緊繃而出現整併，將連帶牽動整體 AI 算力市場的定價與供需格局。",
+        "url": "https://technews.tw/2026/12/31/nvidia-funded-an-explosion-of-ai-companies-now-it-might-leave-them-hanging/",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "Rapidus 攜手 NVIDIA 布局 AI 晶圓廠，日本半導體復興尋求新突破",
+        "bullets": [
+          "日本半導體國家隊 Rapidus 正加速推動 2 奈米先進製程量產，並宣布與輝達展開深度合作以優化晶片製造。",
+          "雙方合作將有助於提升日本在次世代 AI 硬體與先進製程上的生產效率，力求重振本土半導體產業。"
+        ],
+        "analysis": "結合 Rapidus 的 2 奈米製程企圖心與輝達的晶片設計需求，反映出全球半導體供應鏈正加速往在地化與 AI 專屬產能靠攏。",
+        "url": "https://technews.tw/2026/12/31/japans-rapidus-taps-nvidia-to-speed-up-chipmaking/",
+        "related_history": [
+          {
+            "date": "2026-12-16",
+            "title": "Rapidus 靠輝達加速 2 奈米開發，外媒看 SRAM、製程穩定性挑戰未解",
+            "relation": "呼應先前 Rapidus 引入輝達技術加速 2 奈米製程發展的策略延續與最新佈局進展。"
+          }
+        ]
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "南韓 2027 年將向企業配發 3.3 萬顆 GPU，砸巨資拚頂尖 AI 模型",
+        "bullets": [
+          "南韓科學技術情報通信部宣布，2027 年將大規模向國內企業配發 33,000 顆圖形處理器（GPU），規模較以往暴增 3.7 倍。",
+          "南韓政府同時投入 4.65 兆韓圜全力推動本土頂尖 AI 模型與算力基礎建設的發展。"
+        ],
+        "analysis": "面對全球 AI 算力軍備競賽，南韓政府透過國家級資源補貼與 GPU 配發，展現鞏固自主 AI 技術主權與產業競爭力的強烈決心。",
+        "url": "https://technews.tw/2026/12/30/s-korea-to-distribute-33000-gpus-next-year-to-support-ai-development/",
+        "related_history": []
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "小米發布新一代通用機器人模型 Xiaomi-Robotics-2 擬全面開源",
+        "bullets": [
+          "小米正式發表新一代通用機器人基座模型 Xiaomi-Robotics-2，展現其在實體 AI 與機器人領域的技術累積。",
+          "官方計劃在近期將該模型全面開源，提供全球開發者與研究機構共同投入實體 AI 應用開發。"
+        ],
+        "analysis": "中國科技大廠積極將大模型能力延伸至機器人硬體，透過開源策略吸引生態系參與，加速推動具身智能（Embodied AI）的商業化落地。",
+        "url": "https://technews.tw/2026/12/30/xiaomi-unveils-next-generation-general-purpose-robotics-model/",
+        "related_history": []
+      },
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "美超微晶片走私案爆內幕，訴訟指輝達員工遭收買放行 25 億美元產品",
+        "bullets": [
+          "一項針對涉嫌走私價值 25 億美元科技產品的訴訟文件指出，輝達一名負責亞太地區資料中心查核的員工涉嫌遭到收買。",
+          "該內部員工涉嫌在審查程序中放行受管制的高階晶片，導致大量硬體最終流入亞太特定市場。"
+        ],
+        "analysis": "此案凸顯出美國出口管制禁令在執行層面上，仍面臨內部員工遭利誘及跨國供應鏈合規查核的嚴重漏洞，恐促使美方祭出更嚴格的追蹤法規。",
+        "url": "https://technews.tw/2026/12/31/smugglers-paid-off-nvidia-inspector-in-scheme-to-allow-2-5-billion-worth-of-chips-to-reach-china-lawsuit-claims/",
+        "related_history": [
+          {
+            "date": "2026-12-25",
+            "title": "紐時：美超微是輝達最老盟友，如今疑成晶片走私中國後門",
+            "relation": "延續先前關於美超微與輝達供應鏈涉及晶片走私流向爭議的司法訴訟與內部內幕爆料。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "generated_at": "2026-12-30T12:50:58+08:00",
     "items": [
