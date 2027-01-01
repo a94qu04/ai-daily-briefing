@@ -1,5 +1,121 @@
 [
   {
+    "date": "2027-01-01",
+    "generated_at": "2027-01-01T13:15:35+08:00",
+    "items": [
+      {
+        "category": "政策法規與資安隱私",
+        "source": "科技新報 AI",
+        "title": "AI 網攻席捲美國 17 州，企業如何守住下一道資安防線？",
+        "bullets": [
+          "2026 年 12 月初起，美國 17 州政府系統遭遇罕見且具高度協同性的 AI 網路攻擊風暴。",
+          "攻擊事件突顯數位基礎設施脆弱性，迫使各界重新審視企業與政府的資安防護韌性。",
+          "資安專家呼籲企業應加速升級防禦機制，應對由自主 AI 代理驅動的自動化攻擊浪潮。"
+        ],
+        "analysis": "隨著 AI 攻擊工具日趨自動化，美國多州政府系統遭駭凸顯了公共部門與企業資安防線正面臨前所未有的結構性危機。",
+        "url": "https://infosecu.technews.tw/2027/01/01/ai-cyberattacks-hit-17-us-states-as-businesses-face-security-challenges/",
+        "related_history": [
+          {
+            "date": "2026-12-30",
+            "title": "AI 駭客工具 Artex 引爆全球網攻潮，歐美醫療與金融機構防線失守",
+            "relation": "延續近期由新型 AI 攻擊工具引發的全球性網攻浪潮，資安威脅已從企業擴大至美國多州政府系統。"
+          }
+        ]
+      },
+      {
+        "category": "模型與技術突破",
+        "source": "科技新報 AI",
+        "title": "AI 影像愈來愈強為何還是有「假感」？關鍵在缺乏物理經驗",
+        "bullets": [
+          "近期聖誕節廣告遭大量指為「AI 垃圾內容」，顯示現今生成的 AI 影像仍存有明顯瑕疵。",
+          "外媒與專家分析指出，主因在於現行模型缺乏真實世界的物理經驗與邏輯推演。",
+          "如何讓 AI 模型具備基礎物理常識，將是突破視覺內容「假感」的關鍵技術瓶頸。"
+        ],
+        "analysis": "儘管生成式 AI 視覺效果日益逼真，但缺乏物理真實感的缺陷依然明顯，這也成為區分優質內容與低品質 AI 垃圾內容的重要分水嶺。",
+        "url": "https://technews.tw/2027/01/01/why-ai-images-look-fake/",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "傳英特爾擬收購成立半年 CPU 新創 Rosaic Labs，罕見開放 Atom 技術搶攻 AI 資料中心",
+        "bullets": [
+          "市場傳出英特爾有意收購成立僅半年的 CPU 新創公司 Rosaic Labs。",
+          "此舉罕見地開放了英特爾的 Atom 技術，意在積極搶攻次世代 AI 資料中心市場。",
+          "透過新創團隊的創新架構與自身晶片技術結合，英特爾企圖在競爭激烈的伺服器市場尋求突破。"
+        ],
+        "analysis": "英特爾透過收購與開放核心技術企圖切入 AI 資料中心，反映出傳統晶片巨頭在算力需求暴增下積極尋求架構創新的轉型壓力。",
+        "url": "https://finance.technews.tw/2026/12/31/intel-acquire-cpu-startup-rosaic-labs-atom-tech/",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "LG 將於 CES 2027 發表「LG Onspire」，靠主控 AI 代理告別手動操作",
+        "bullets": [
+          "LG 電子宣布將在 CES 2027 推出全新主控 AI 代理系統「LG Onspire」。",
+          "該系統旨在透過智慧代理接管各類家電與設備，讓使用者徹底告別複雜的手動操作。",
+          "此產品展現出消費性電子大廠全面轉向 AI 原生互動介面的最新企圖心。"
+        ],
+        "analysis": "家電大廠正加速將代理型 AI 導入智慧家庭生態系，期望透過自然語言與自主代理簡化人機互動，搶占下一代智慧生活入口。",
+        "url": "https://technews.tw/2026/12/31/lg-electronics-to-unveil-lg-onspire-at-ces-2027/",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "OpenAI 不排除自建晶圓廠：AI 改變晶片設計才起步",
+        "bullets": [
+          "OpenAI 硬體副總裁 Richard Ho 透露，未來不排除從晶片設計直接跨足晶圓製造領域。",
+          "隨著人工智慧對專用晶片的需求呈指數級增長，AI 技術本身也正在彻底改變傳統的晶片設計流程。",
+          "此舉顯示頂尖 AI 研發商正逐步向上游硬體基建靠攏，意圖掌控晶片供應的主動權。"
+        ],
+        "analysis": "AI 新創巨頭跨足硬體製造的野心逐漸浮現，若 OpenAI 未來真的自建晶圓廠，將對現有的半導體代工與晶片設計生態帶來深遠影響。",
+        "url": "https://technews.tw/2026/12/31/openai-fab-chip-design-ai/",
+        "related_history": []
+      },
+      {
+        "category": "硬體與應用落地",
+        "source": "科技新報 AI",
+        "title": "光通訊零組件全面吃緊，1.6T 光模組成本飆升、新規格醞釀調價",
+        "bullets": [
+          "TrendForce 研究顯示，受惠於 AI 資料中心需求強勁，上游 InP 基板、雷射與 DSP 晶片全面吃緊。",
+          "高速 1.6T 光模組面臨嚴峻的成本飆升壓力，相關供應鏈正醞釀新一波規格調價。",
+          "光通訊元件短缺已成為制約次世代 AI 伺服器與資料中心擴建速度的另一項關鍵瓶頸。"
+        ],
+        "analysis": "隨著 AI 算力規模持續擴大，網路傳輸頻寬需求暴增，光通訊零組件的短缺與漲價顯示 AI 硬體瓶頸已從運算晶片蔓延至傳輸介面。",
+        "url": "https://technews.tw/2026/12/31/optical-components-shortage-1-6t-module-costs-surge-price-hike/",
+        "related_history": []
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "多鄰國跌深 分析師看好潛力、AI 助降營運成本",
+        "bullets": [
+          "語言學習平台多鄰國（Duolingo）股價近期自歷史高點重挫近七成，市場原先擔憂 AI 將取代核心業務。",
+          "不過華爾街分析師認為，公司透過導入 AI 技術大幅降低了營運成本，展現出強韌的獲利潛力。",
+          "這項轉變顯示出實用型軟體服務能有效利用 AI 提升效率，在市場震盪中維持競爭優勢。"
+        ],
+        "analysis": "市場對 AI 衝擊軟體服務的恐慌導致相關個股回檔，但像多鄰國這樣成功將 AI 內化為成本優勢的企業，反而具備長期的投資價值。",
+        "url": "https://finance.technews.tw/2026/12/31/duolingo-stock-is-down-from-its-peak-why-its-a-smart-bet-for-2027/",
+        "related_history": []
+      },
+      {
+        "category": "商業與市場動態",
+        "source": "科技新報 AI",
+        "title": "Palantir 深化與美軍合作 Maven 營收估倍增",
+        "bullets": [
+          "AI 數據分析軟體商 Palantir 持續深化與美國國防部的軍事合作關係。",
+          "為美軍開發的 AI 戰場管理系統 Maven 展現強大成效，帶動相關國防 AI 營收在 2027 年預估將實現倍增。",
+          "此發展確立了 Palantir 在全球國防科技與 AI 戰場管理領域的領頭羊地位。"
+        ],
+        "analysis": "地緣政治與國防需求的升溫，正成為頂尖 AI 軟體公司業績爆發的主要推動力，商業化防衛 AI 的市場規模正快速擴張。",
+        "url": "https://technews.tw/2026/12/31/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027/",
+        "related_history": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "generated_at": "2026-12-31T12:55:24+08:00",
     "items": [
